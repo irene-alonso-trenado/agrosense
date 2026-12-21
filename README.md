@@ -33,14 +33,14 @@ contact form.
 ## 3. Team and role assignment criteria
 | Member | Role | Why |
 |---|---|---|
-| [Fernando] | CEO & CFO | [Why] |
-| [Irene Alonso Trenado] | CTO | [Why] |
-| [Jaime] | CPO | [Why] |
-| [Marcos] | Lead Designer (UX/UI) | [Why] |
-| [José] | COO | [Why] |
-| [Sara] | CMO | [Why] |
-We also balanced the workload: every member built at least one section of the
-website, their own personal page and part of this document.
+| Fernando | CEO & CFO | [Why] |
+| Irene Alonso Trenado | CTO | [Why] |
+| Jaime | CPO | [Why] |
+| Marcos | Lead Designer (UX/UI) | [Why] |
+| José | COO | [Why] |
+| Sarah | CMO | [Why] |
+
+We also balanced the workload: every member built at least one section of the website, their own personal page and part of this document.
 ## 4. Sitemap
 ```mermaid
 graph TD
@@ -112,23 +112,16 @@ fast.
 server (Live Server locally, GitHub Pages online); opening the HTML files
 with a double click does not load them.
 ## 7. Partner selection
-29 / 103
 | Company | Website | Why we chose it |
 |---|---|---|
-| Libelium | https://www.libelium.com | Spanish leader in IoT sensors for
-smart agriculture. |
-| Netafim | https://www.netafim.com | World leader in drip irrigation; our
-valves work with this kind of system. |
-| Arduino | https://www.arduino.cc | Hardware platform used to prototype our
-sensors. |
-| Espressif Systems | https://www.espressif.com | Maker of the ESP32 chip
-used in our devices. |
-| The Things Industries | https://www.thethingsindustries.com | LoRaWAN
-network technology that carries our data. |
-| Telefonica Tech | https://telefonicatech.com | IoT connectivity and cloud
-services to scale in Spain. |
-Together they cover every layer of our product: sensors, irrigation, network
-and cloud.
+| Libelium | https://www.libelium.com | Spanish leader in IoT sensors for smart agriculture. |
+| Netafim | https://www.netafim.com | World leader in drip irrigation; our valves work with this kind of system. |
+| Arduino | https://www.arduino.cc | Hardware platform used to prototype our sensors. |
+| Espressif Systems | https://www.espressif.com | Maker of the ESP32 chip used in our devices. |
+| The Things Industries | https://www.thethingsindustries.com | LoRaWAN network technology that carries our data. |
+| Telefonica Tech | https://telefonicatech.com | IoT connectivity and cloud services to scale in Spain. |
+
+Together they cover every layer of our product: sensors, irrigation, network and cloud.
 ## 8. Team work
 [Team work]
 ## 9. Problems during the development
@@ -141,12 +134,14 @@ of part of the code. Every member reviewed, adapted and tested the code, and
 the explanations in this document describe how each part works.
 ## 12. Development log
 Every member adds one line to their own list each time they push a change.
-### [Fernando] - CEO & CFO
-### [Irene Alonso Trenado] - CTO
+### Fernando - CEO & CFO
+### Irene Alonso Trenado - CTO
 · (2026-12-21) Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
-30 / 103
-### [Jaime] - CPO
-### [Marcos] - UX/UI Lead
-### [José] - COO
-### [Sara] - CMO
+· (2026-12-21) Changed some errors from the README
+
+
+### Jaime - CPO
+### Marcos - UX/UI Lead
+### José - COO
+### Sarah - CMO
