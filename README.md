@@ -1,2 +1,152 @@
-# AgroSense
-AgroSense - Smart irrigation powered by IoT. Practical Work II.
+# AgroSense - Smart irrigation powered by IoT
+**Live website:** https://irene-alonso-trenado.github.io/agrosense/
+**Repository:** https://github.com/irene-alonso-trenado/agrosense
+Practical Work II - Fundamentals of Computer Engineering - Universidad
+Francisco de Vitoria.
+## 1. Startup overview
+AgroSense is a fictional startup that sells a smart irrigation system for
+farms. Wireless soil sensors measure moisture and temperature, send the data
+by LoRaWAN to a cloud platform, and smart valves water each field only when
+the soil needs it.
+## 2. Product design
+- **Product:** a sensor kit (soil sensors, smart valve and LoRaWAN gateway)
+plus a monthly subscription to the AgroSense Cloud platform.
+- **Problem:** many farms water by habit or by timer, which wastes water and
+money, while droughts in Spain are more frequent every year.
+- **Users:** small and medium farms, vineyards, orchards and agricultural
+cooperatives.
+- **Value proposition:** up to 30% less water, real-time data on any device
+and automatic irrigation without changing the existing pipes.
+- **Business model:** one-time sensor kit (EUR 249) + monthly plans: Starter
+(EUR 19), Pro (EUR 49) and Cooperative (custom price).
+- **Why this product:** in Practical Work I we studied the Internet of
+Things, focusing on devices that take periodic readings from a sensor, decide
+and act. Agriculture was one of our case studies, so AgroSense turns that
+research into a product.
+- **How it translates into the web application:** the Home page presents the
+value proposition and the Field Twin, a live digital twin of a 6-zone farm;
+the Product page explains features, how it works, use cases and pricing,
+includes a water savings calculator and links to one page per core feature;
+the rest of the pages present the company, the team, the partners and the
+contact form.
+27 / 103
+## 3. Team and role assignment criteria
+| Member | Role | Why |
+|---|---|---|
+| [Fernando] | CEO & CFO | [Why] |
+| [Irene Alonso Trenado] | CTO | [Why] |
+| [Jaime] | CPO | [Why] |
+| [Marcos] | Lead Designer (UX/UI) | [Why] |
+| [José] | COO | [Why] |
+| [Sara] | CMO | [Why] |
+We also balanced the workload: every member built at least one section of the
+website, their own personal page and part of this document.
+## 4. Sitemap
+```mermaid
+graph TD
+ A[index.html - Home] --> B[product.html]
+ B --> FS[feature-sensors.html]
+ B --> FV[feature-valves.html]
+ B --> FC[feature-cloud.html]
+ A --> C[about.html]
+ A --> D[team.html]
+ A --> E[blog.html]
+ A --> F[partners.html]
+ A --> G[faq.html - FAQ and legal]
+ A --> H[contact.html]
+ D --> M1[member-1.html]
+ D --> M2[member-2.html]
+ D --> M3[member-3.html]
+ D --> M4[member-4.html]
+ D --> M5[member-5.html]
+ D --> M6[member-6.html]
+```
+## 5. Technologies used
+- **HTML5:** structure of every page, using semantic tags (header, nav, main,
+section, article, footer).
+- **CSS3:** one global stylesheet (css/styles.css) linked from every page,
+built on design tokens (CSS variables) that are redefined for the dark theme;
+three modular stylesheets for specific views (dashboard.css, calculator.css
+and feature.css); Flexbox and Grid for the layout, keyframe animations and a
+media query for mobile devices.
+28 / 103
+- **JavaScript (client-side only):** js/main.js adds the dark mode (saved
+with localStorage), the mobile menu, the Field Twin (setInterval repeats a
+read-decide-act cycle every 2 seconds for 6 simulated sensors), the water
+savings calculator, the contact form validation, the FAQ accordion, and the
+blog and partners pages loaded with fetch(). No backend and no private keys.
+- **JSON:** data/blog-posts.json and data/partners.json keep the content
+separate from the HTML; the pages build their cards from these files.
+- **SVG:** the logo (also used as favicon) and the three feature
+illustrations are original vector graphics created for the project, sharp at
+any size and under 2 KB each.
+- **Git and GitHub:** version control and teamwork; **GitHub Pages** to
+publish the website.
+- **What we learned:** [What we learned]
+## 6. Architecture (technical notes)
+```text
+agrosense/
+|-- index.html Home page (root, served by GitHub Pages)
+|-- 404.html Custom error page
+|-- README.md This document (DDD)
+|-- LICENSE MIT License
+|-- .gitignore Excludes OS and editor files
+|-- css/styles.css Global stylesheet (light and dark theme)
+|-- css/dashboard.css Modular stylesheet for the Field Twin
+|-- css/calculator.css Modular stylesheet for the calculator
+|-- css/feature.css Modular stylesheet for the feature pages
+|-- js/main.js Client-side scripts
+|-- data/ JSON content (blog posts and partners)
+|-- assets/images/ Team photos (WebP), logo and illustrations (SVG)
+|-- assets/docs/ Team CVs and product brochure (PDF)
+|-- public/ All secondary pages, including the 3 feature pages
+```
+- index.html is in the root so GitHub Pages opens it as the landing page.
+- Pages inside public/ use relative paths with ../ to reach css/, js/ and
+assets/.
+- 404.html uses paths starting with /agrosense/ because it can be shown at
+any URL.
+- Images are compressed WebP files to keep the repository light and the pages
+fast.
+- The JSON files are loaded with fetch(), so the site must be served by a web
+server (Live Server locally, GitHub Pages online); opening the HTML files
+with a double click does not load them.
+## 7. Partner selection
+29 / 103
+| Company | Website | Why we chose it |
+|---|---|---|
+| Libelium | https://www.libelium.com | Spanish leader in IoT sensors for
+smart agriculture. |
+| Netafim | https://www.netafim.com | World leader in drip irrigation; our
+valves work with this kind of system. |
+| Arduino | https://www.arduino.cc | Hardware platform used to prototype our
+sensors. |
+| Espressif Systems | https://www.espressif.com | Maker of the ESP32 chip
+used in our devices. |
+| The Things Industries | https://www.thethingsindustries.com | LoRaWAN
+network technology that carries our data. |
+| Telefonica Tech | https://telefonicatech.com | IoT connectivity and cloud
+services to scale in Spain. |
+Together they cover every layer of our product: sensors, irrigation, network
+and cloud.
+## 8. Team work
+[Team work]
+## 9. Problems during the development
+[Problems]
+## 10. Conclusions
+[Conclusions]
+## 11. Use of AI tools
+We used AI tools to help us plan the structure and generate a first version
+of part of the code. Every member reviewed, adapted and tested the code, and
+the explanations in this document describe how each part works.
+## 12. Development log
+Every member adds one line to their own list each time they push a change.
+### [Fernando] - CEO & CFO
+### [Irene Alonso Trenado] - CTO
+· (2026-12-21) Created the project structure, the global stylesheet with dark
+mode, the base JavaScript, the SVG logo and this README template.
+30 / 103
+### [Jaime] - CPO
+### [Marcos] - UX/UI Lead
+### [José] - COO
+### [Sara] - CMO
