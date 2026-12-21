@@ -1,0 +1,82 @@
+/* ===== Water savings calculator (only loaded by product.html) ===== */
+
+.calculator {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.calc-form {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.calc-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.calc-form input[type="range"] {
+  width: 100%;
+  accent-color: var(--lime);
+  cursor: pointer;
+}
+
+.calc-form select {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.range-value {
+  font-family: var(--mono);
+  color: var(--heading);
+}
+
+.calc-results {
+  background: var(--black);
+  color: #e6eee7;
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.calc-results h3 {
+  color: var(--lime);
+  margin-bottom: 1rem;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.result-row strong {
+  font-family: var(--mono);
+  font-size: 1.2rem;
+  color: var(--lime);
+}
+
+.calc-plan {
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+}
+
+.calc-plan strong {
+  color: var(--lime);
+}
+
+@media (max-width: 800px) {
+  .calculator {
+    grid-template-columns: 1fr;
+  }
+}

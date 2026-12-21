@@ -32,3 +32,45 @@ const yearSpan = document.getElementById("year");
 if (yearSpan) {
  yearSpan.textContent = new Date().getFullYear();
 }
+
+// 5. Water savings calculator (Product page)
+const calcForm = document.getElementById("calc-form");
+if (calcForm) {
+  const WATER_PRICE = 0.45; // euros per cubic metre (estimate)
+  const KIT_PRICE = 249;    // one sensor kit covers up to 5 hectares
+  const hectaresInput = document.getElementById("hectares");
+  const cropSelect = document.getElementById("crop");
+  const methodSelect = document.getElementById("method");
+
+  function recommendPlan(hectares) {
+    if (hectares <= 5) return { label: "Starter (€19/month)", monthly: 19 };
+    if (hectares <= 20) return { label: "Pro (€49/month)", monthly: 49 };
+    return { label: "Cooperative (custom, from €99/month)", monthly: 99 };
+  }
+
+  function formatNumber(value) {
+    return Math.round(value).toLocaleString("en-GB");
+  }
+
+  function calculate() {
+    const hectares = Number(hectaresInput.value);
+    const waterPerHectare = Number(cropSelect.value); // m³ per hectare per year
+    const savingPercent = Math.round(Number(methodSelect.value) * 100); // 0.35 means 35%
+    const currentWater = hectares * waterPerHectare;
+    const savedWater = currentWater * savingPercent / 100;
+    const savedMoney = savedWater * WATER_PRICE;
+    const plan = recommendPlan(hectares);
+    const firstYearCost = Math.ceil(hectares / 5) * KIT_PRICE + plan.monthly * 12;
+    const paybackMonths = firstYearCost / (savedMoney / 12);
+
+    document.getElementById("hectares-value").textContent = hectares + " ha";
+    document.getElementById("res-current").textContent = formatNumber(currentWater) + " m³";
+    document.getElementById("res-saved").textContent = formatNumber(savedWater) + " m³";
+    document.getElementById("res-money").textContent = "€" + formatNumber(savedMoney);
+    document.getElementById("res-payback").textContent = paybackMonths.toFixed(1) + " months";
+    document.getElementById("res-plan").textContent = plan.label;
+  }
+
+  calcForm.addEventListener("input", calculate); // recalculate on every change
+  calculate(); // first calculation
+}

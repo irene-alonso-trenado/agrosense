@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgroSense - Smart irrigation powered by IoT.">
+  <title>Product | AgroSense</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/calculator.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <a href="../index.html" class="logo"><img src="../assets/images/logo.svg" alt="">Agro<span>Sense</span></a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="product.html" class="active">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="partners.html">Partners</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><button class="theme-toggle" aria-label="Switch between light and dark mode">🌙</button></li>
+        <li><a href="contact.html" class="btn btn-primary">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>The AgroSense system</h1>
+        <p>Sensors, smart valves and a cloud platform working together to irrigate with precision.</p>
+      </div>
+    </section>
+    <!-- Core features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Core features</h2>
+          <p>Everything you need to irrigate each field at the right moment.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card feature-link" href="feature-sensors.html">
+            <div class="icon">🌱</div>
+            <h3>Soil sensors</h3>
+            <p>Wireless probes measure soil moisture and temperature at two depths. Batteries last up to 3 years.</p>
+            <p class="more">Learn more →</p>
+          </a>
+          <a class="card feature-link" href="feature-valves.html">
+            <div class="icon">🚰</div>
+            <h3>Smart valve controller</h3>
+            <p>Connects to your existing pipes and opens or closes irrigation lines automatically.</p>
+            <p class="more">Learn more →</p>
+          </a>
+          <div class="card">
+            <div class="icon">📶</div>
+            <h3>LoRaWAN gateway</h3>
+            <p>Long-range, low-power network that covers up to 10 km, even in fields without mobile coverage.</p>
+          </div>
+          <a class="card feature-link" href="feature-cloud.html">
+            <div class="icon">☁️</div>
+            <h3>AgroSense Cloud</h3>
+            <p>Dashboard with live data, history charts and irrigation rules for every field and crop.</p>
+            <p class="more">Learn more →</p>
+          </a>
+          <div class="card">
+            <div class="icon">🌦️</div>
+            <h3>Weather integration</h3>
+            <p>Skips irrigation automatically when rain is forecast for the next hours.</p>
+          </div>
+          <div class="card">
+            <div class="icon">📊</div>
+            <h3>Water reports</h3>
+            <p>Monthly reports of water used and saved, ready for subsidies and sustainability audits.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- How it works -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>How it works</h2>
+          <p>From the soil to your phone in three steps.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>Measure</h3>
+            <p>Sensors read soil moisture, temperature and rain every 5 minutes, in a continuous loop.</p>
+          </div>
+          <div class="step">
+            <h3>Send</h3>
+            <p>Each reading travels by LoRaWAN to the gateway and from there to the AgroSense Cloud.</p>
+          </div>
+          <div class="step">
+            <h3>Decide and act</h3>
+            <p>The platform compares the data with your crop rules and opens or closes the valves. You get an alert on your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Use cases -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Use cases</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Vineyards</h3>
+            <p>Controlled water stress to improve grape quality, with precise data for each plot.</p>
+          </div>
+          <div class="card">
+            <h3>Fruit orchards</h3>
+            <p>Drip irrigation adjusted tree by tree area, avoiding both drought and root diseases.</p>
+          </div>
+          <div class="card">
+            <h3>Cooperatives</h3>
+            <p>One dashboard for dozens of farms, with shared water reports for the whole cooperative.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Water savings calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-title">
+          <h2>Water savings calculator</h2>
+          <p>Move the controls to estimate how much water and money AgroSense would save on your farm.</p>
+        </div>
+        <div class="calculator">
+          <form id="calc-form" class="card calc-form">
+            <div>
+              <label for="hectares">Farm size: <span class="range-value" id="hectares-value">10 ha</span></label>
+              <input type="range" id="hectares" min="1" max="100" value="10">
+            </div>
+            <div>
+              <label for="crop">Main crop</label>
+              <select id="crop">
+                <option value="1500">Vineyard</option>
+                <option value="2500">Olive grove</option>
+                <option value="5500">Fruit orchard</option>
+                <option value="4500">Vegetables</option>
+              </select>
+            </div>
+            <div>
+              <label for="method">Current irrigation</label>
+              <select id="method">
+                <option value="0.25">Drip irrigation with a timer</option>
+                <option value="0.30">Sprinklers with a timer</option>
+                <option value="0.35">Flood irrigation</option>
+              </select>
+            </div>
+            <p class="post-meta">Estimates based on average water use per crop and a water price of €0.45/m³.</p>
+          </form>
+          <div class="calc-results">
+            <h3>Your estimated results</h3>
+            <div class="result-row">
+              <span>Water used per year</span>
+              <strong id="res-current">--</strong>
+            </div>
+            <div class="result-row">
+              <span>Water saved per year</span>
+              <strong id="res-saved">--</strong>
+            </div>
+            <div class="result-row">
+              <span>Money saved per year</span>
+              <strong id="res-money">--</strong>
+            </div>
+            <div class="result-row">
+              <span>Payback time</span>
+              <strong id="res-payback">--</strong>
+            </div>
+            <p class="calc-plan">Recommended plan: <strong id="res-plan">--</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Pricing -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-title">
+          <h2>Pricing plans</h2>
+          <p>One-time sensor kit (€249) + a monthly plan. Cancel at any time.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card price-card">
+            <h3>Starter</h3>
+            <p class="price">€19<span>/month</span></p>
+            <ul>
+              <li>Up to 5 hectares</li>
+              <li>4 soil sensors</li>
+              <li>Live dashboard and alerts</li>
+              <li>Email support</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Choose Starter</a>
+          </div>
+          <div class="card price-card featured">
+            <span class="badge">Most popular</span>
+            <h3>Pro</h3>
+            <p class="price">€49<span>/month</span></p>
+            <ul>
+              <li>Up to 20 hectares</li>
+              <li>12 soil sensors</li>
+              <li>Automatic valve control</li>
+              <li>Weather integration</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Choose Pro</a>
+          </div>
+          <div class="card price-card">
+            <h3>Cooperative</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>Unlimited hectares</li>
+              <li>Multi-farm dashboard</li>
+              <li>API access</li>
+              <li>On-site installation</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AgroSense</h4>
+          <p>Smart irrigation powered by IoT. Grow more with less water.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="faq.html#terms">Terms of use</a></li>
+            <li><a href="faq.html#privacy">Privacy policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AgroSense. All rights reserved. ·
+          <a href="https://github.com/irene-alonso-trenado/agrosense" target="_blank">GitHub repository</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

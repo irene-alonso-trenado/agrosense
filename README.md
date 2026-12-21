@@ -142,6 +142,7 @@ mode, the base JavaScript, the SVG logo and this README template.
 
 
 ### Jaime - CPO
+· (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 ### Marcos - UX/UI Lead
 ### José - COO
 ### Sarah - CMO
