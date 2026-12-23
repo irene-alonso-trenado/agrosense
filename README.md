@@ -33,12 +33,12 @@ contact form.
 ## 3. Team and role assignment criteria
 | Member | Role | Why |
 |---|---|---|
-| Fernando Gutiérrez Díaz | CEO & CFO | [Why] |
-| Irene Alonso Trenado | CTO | [Why] |
-| Jaime Barceló Guerrero | CPO | [Why] |
-| Marcos Hernández Sebastián | Lead Designer (UX/UI) | [Why] |
-| José Luis García Martínez | COO | [Why] |
-| Sarah González Henrique | CMO | [Why] |
+| Fernando Gutiérrez Díaz | CEO & CFO | Strong communication and organisation skills. Enjoys presenting ideas and planning, so they lead the vision, the partnerships and the budget. |
+| Irene Alonso Trenado | CTO | The member with the most experience in HTML, CSS and Git, so they set up the repository, the base structure and the technical standards. |
+| Jaime Barceló Guerrero | CPO | Interested in understanding users' needs; turned our IoT research into a product with clear features and prices. |
+| Marcos Hernández Sebastián | Lead Designer (UX/UI) | Creative profile with an eye for design; responsible for the visual identity, the blog and the product brochure. |
+| José Luis García Martínez | COO | Organised and methodical; coordinated tasks and deadlines and built the contact and feature pages. |
+| Sarah González Henrique | CMO | Interested in communication and social media; responsible for how AgroSense presents itself to farmers. |
 
 We also balanced the workload: every member built at least one section of the website, their own personal page and part of this document.
 ## 4. Sitemap
@@ -139,7 +139,8 @@ of part of the code. Every member reviewed, adapted and tested the code, and
 the explanations in this document describe how each part works.
 ## 12. Development log
 Every member adds one line to their own list each time they push a change.
-### Fernando - CEO & CFO
+### Fernando Gutiérrez Díaz - CEO & CFO
+· (2026-12-23) · Built the About page and the Team page with the organisational chart, and wrote the role assignment criteria.
 ### Irene Alonso Trenado - CTO
 · (2026-12-21) · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
