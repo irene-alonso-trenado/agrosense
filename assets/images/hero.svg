@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd8e8"/>
+      <stop offset="1" stop-color="#eef6e6"/>
+    </linearGradient>
+    <pattern id="crops" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(-6)">
+      <rect width="44" height="44" fill="#7cc142"/>
+      <rect width="44" height="16" fill="#5fa832"/>
+    </pattern>
+  </defs>
+
+  <!-- Sky and sun -->
+  <rect width="1600" height="700" fill="url(#sky)"/>
+  <circle cx="1380" cy="120" r="70" fill="#ffd166"/>
+
+  <!-- Hills and fields -->
+  <path d="M0 360 C300 290 620 350 900 310 C1160 275 1400 320 1600 290 V700 H0 Z" fill="#2e7d4f"/>
+  <path d="M0 450 C400 400 800 440 1200 410 C1400 395 1500 398 1600 388 V700 H0 Z" fill="url(#crops)"/>
+  <path d="M0 570 C500 530 1000 565 1600 525 V700 H0 Z" fill="#1f5d3a"/>
+
+  <!-- Cloud platform -->
+  <g fill="#ffffff">
+    <circle cx="1060" cy="150" r="42"/>
+    <circle cx="1110" cy="125" r="55"/>
+    <circle cx="1170" cy="155" r="38"/>
+    <rect x="1030" y="150" width="170" height="44" rx="22"/>
+  </g>
+  <g fill="#7cc142">
+    <rect x="1078" y="152" width="14" height="22"/>
+    <rect x="1100" y="138" width="14" height="36"/>
+    <rect x="1122" y="126" width="14" height="48"/>
+    <rect x="1144" y="146" width="14" height="28"/>
+  </g>
+
+  <!-- Data travelling from the sensors to the cloud -->
+  <g stroke="#ffffff" stroke-width="4" stroke-dasharray="10 10" fill="none" opacity="0.9">
+    <path d="M960 405 Q1000 280 1070 196"/>
+    <path d="M1200 388 Q1170 290 1130 196"/>
+    <path d="M1440 372 Q1320 260 1185 190"/>
+  </g>
+
+  <!-- Soil sensors with wireless signal -->
+  <g>
+    <rect x="946" y="410" width="28" height="44" rx="6" fill="#1f5d3a"/>
+    <circle cx="960" cy="424" r="5" fill="#7cc142"/>
+    <rect x="1186" y="394" width="28" height="44" rx="6" fill="#1f5d3a"/>
+    <circle cx="1200" cy="408" r="5" fill="#7cc142"/>
+    <rect x="1426" y="378" width="28" height="44" rx="6" fill="#1f5d3a"/>
+    <circle cx="1440" cy="392" r="5" fill="#7cc142"/>
+  </g>
+  <g stroke="#4fc3f7" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M984 398 A20 20 0 0 1 984 426"/>
+    <path d="M1224 382 A20 20 0 0 1 1224 410"/>
+    <path d="M1464 366 A20 20 0 0 1 1464 394"/>
+  </g>
+
+  <!-- Irrigation pipe and water drops -->
+  <rect x="0" y="606" width="1600" height="14" fill="#90a4ae"/>
+  <g fill="#4fc3f7">
+    <path d="M900 628 C893 640 893 647 900 649 C907 647 907 640 900 628 Z"/>
+    <path d="M1020 628 C1013 640 1013 647 1020 649 C1027 647 1027 640 1020 628 Z"/>
+    <path d="M1140 628 C1133 640 1133 647 1140 649 C1147 647 1147 640 1140 628 Z"/>
+    <path d="M1260 628 C1253 640 1253 647 1260 649 C1267 647 1267 640 1260 628 Z"/>
+    <path d="M1380 628 C1373 640 1373 647 1380 649 C1387 647 1387 640 1380 628 Z"/>
+    <path d="M1500 628 C1493 640 1493 647 1500 649 C1507 647 1507 640 1500 628 Z"/>
+  </g>
+</svg>

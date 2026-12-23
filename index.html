@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgroSense - Smart irrigation powered by IoT.">
+  <title>AgroSense | Smart irrigation powered by IoT</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <a href="index.html" class="logo"><img src="assets/images/logo.svg" alt="">Agro<span>Sense</span></a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="public/product.html">Product</a></li>
+        <li><a href="public/about.html">About</a></li>
+        <li><a href="public/team.html">Team</a></li>
+        <li><a href="public/blog.html">Blog</a></li>
+        <li><a href="public/partners.html">Partners</a></li>
+        <li><a href="public/faq.html">FAQ</a></li>
+        <li><button class="theme-toggle" aria-label="Switch between light and dark mode">🌙</button></li>
+        <li><a href="public/contact.html" class="btn btn-primary">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: value proposition -->
+    <section class="hero">
+      <div class="container">
+        <h1>Every field knows when it is thirsty.</h1>
+        <p>AgroSense turns a farm into a connected system: wireless soil sensors, smart valves and a cloud platform that waters each zone only when it needs it, saving up to 30% of irrigation water.</p>
+        <div class="hero-buttons">
+          <a href="#field-twin" class="btn btn-primary">See the Field Twin live</a>
+          <a href="public/product.html#calculator" class="btn btn-outline">Calculate your savings</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights (social proof) -->
+    <section class="section section-alt">
+      <div class="container stats">
+        <div><p class="stat-number">30%</p><p>less water in our pilot farms</p></div>
+        <div><p class="stat-number">5 min</p><p>between sensor readings</p></div>
+        <div><p class="stat-number">10 km</p><p>LoRaWAN range per gateway</p></div>
+        <div><p class="stat-number">3 years</p><p>sensor battery life</p></div>
+      </div>
+    </section>
+
+    <!-- Key benefits -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Why AgroSense?</h2>
+          <p>Precision irrigation for any farm, without changing your pipes.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card"><div class="icon">💧</div><h3>Save water</h3><p>Irrigate only when soil moisture drops below the level each crop needs.</p></div>
+          <div class="card"><div class="icon">📡</div><h3>Real-time data</h3><p>Moisture, temperature and rain from every sensor, on your phone or laptop.</p></div>
+          <div class="card"><div class="icon">⚙️</div><h3>Automatic valves</h3><p>Each zone opens and closes its own valve following your irrigation rules.</p></div>
+          <div class="card"><div class="icon">🔔</div><h3>Smart alerts</h3><p>Get notified of leaks, frost risk or a sensor with low battery.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Field Twin: live digital twin of a farm -->
+    <section class="section section-alt" id="field-twin">
+      <div class="container">
+        <div class="section-title">
+          <h2>Field Twin: watch a farm think</h2>
+          <p>A live digital twin of a 6-zone farm. Every square is a soil sensor: its colour shows the moisture and its valve opens or closes by itself, exactly like AgroSense does in a real field.</p>
+        </div>
+        <div class="twin">
+          <div class="twin-header">
+            <h3><span class="live-dot"></span>LIVE · Green Valley Farm (simulated)</h3>
+            <p>Last update: <span id="twin-time">--</span></p>
+          </div>
+          <div class="twin-grid" id="twin-grid"></div>
+          <div class="twin-legend">
+            <span><span class="swatch swatch-dry"></span>Dry soil</span>
+            <span><span class="swatch swatch-wet"></span>Moist soil</span>
+            <span><span class="swatch swatch-water"></span>Valve open</span>
+          </div>
+          <div class="twin-stats">
+            <div class="twin-stat">Sensor readings<strong id="twin-readings">0</strong></div>
+            <div class="twin-stat">Valves open<strong id="twin-valves">0 / 6</strong></div>
+            <div class="twin-stat">Water used<strong id="twin-litres">0 L</strong></div>
+            <div class="twin-stat">Saved vs. timer<strong id="twin-saving">0%</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our team</h2>
+          <p>Six engineering students who turned an IoT project into a startup.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card team-card" href="public/member-1.html"><img src="assets/images/member-1.webp" alt="Fernando Gutiérrez Díaz, CEO"><h3>Fernando Gutiérrez Díaz</h3><p class="role">CEO &amp; CFO</p></a>
+          <a class="card team-card" href="public/member-2.html"><img src="assets/images/member-2.webp" alt="Irene Alonso Trenado, CTO"><h3>Irene Alonso Trenado</h3><p class="role">CTO</p></a>
+          <a class="card team-card" href="public/member-3.html"><img src="assets/images/member-3.webp" alt="Jaime Barceló Guerrero, CPO"><h3>Jaime Barceló Guerrero</h3><p class="role">CPO</p></a>
+          <a class="card team-card" href="public/member-4.html"><img src="assets/images/member-4.webp" alt="Marcos Hernández Sebastián, UX/UI Lead"><h3>Marcos Hernández Sebastián</h3><p class="role">UX/UI Lead</p></a>
+          <a class="card team-card" href="public/member-5.html"><img src="assets/images/member-5.webp" alt="José Luis García Martínez, COO"><h3>José Luis García Martínez</h3><p class="role">COO</p></a>
+          <a class="card team-card" href="public/member-6.html"><img src="assets/images/member-6.webp" alt="Sarah González Henrique, CMO"><h3>Sarah González Henrique</h3><p class="role">CMO</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to save water this season?</h2>
+        <p>Book a free 20-minute demo and we will design a sensor plan for your farm.</p>
+        <a href="public/contact.html" class="btn">Request a demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AgroSense</h4>
+          <p>Smart irrigation powered by IoT. Grow more with less water.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="public/about.html">About us</a></li>
+            <li><a href="public/team.html">Team</a></li>
+            <li><a href="public/blog.html">Blog</a></li>
+            <li><a href="public/partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="public/faq.html">FAQ</a></li>
+            <li><a href="public/faq.html#terms">Terms of use</a></li>
+            <li><a href="public/faq.html#privacy">Privacy policy</a></li>
+            <li><a href="public/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AgroSense. All rights reserved. ·
+        <a href="https://github.com/irene-alonso-trenado/agrosense" target="_blank">GitHub repository</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

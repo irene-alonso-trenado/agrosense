@@ -6,10 +6,10 @@ const themeToggle = document.querySelector(".theme-toggle");
 function applyTheme(theme) {
  root.setAttribute("data-theme", theme);
  if (themeToggle) {
-21 / 103
  themeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
  }
 }
+
 applyTheme(localStorage.getItem("agrosense-theme") || "light");
 if (themeToggle) {
  themeToggle.addEventListener("click", () => {
@@ -19,6 +19,7 @@ if (themeToggle) {
  localStorage.setItem("agrosense-theme", newTheme);
  });
 }
+
 // 2. Mobile navigation menu
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
@@ -27,10 +28,90 @@ if (navToggle && navLinks) {
  navLinks.classList.toggle("open");
  });
 }
+
 // 3. Current year in the footer
 const yearSpan = document.getElementById("year");
 if (yearSpan) {
  yearSpan.textContent = new Date().getFullYear();
+}
+
+// 4. Field Twin: live digital twin of a farm (Home page)
+// Six zones, each one with a simulated soil sensor. Every 2 seconds the loop
+// reads all the sensors, applies the irrigation rule and repaints the map.
+const twinGrid = document.getElementById("twin-grid");
+
+if (twinGrid) {
+  const OPEN_BELOW = 30;        // % moisture: the valve opens below this value
+  const CLOSE_ABOVE = 55;       // % moisture: the valve closes above this value
+  const LITRES_PER_CYCLE = 120; // water used by one open valve in one cycle
+  const TIMER_SHARE = 0.35;     // a fixed timer waters each zone 35% of the time
+
+  const zones = [
+    { name: "Zone A · Vineyard", moisture: 44, watering: false },
+    { name: "Zone B · Vineyard", moisture: 36, watering: false },
+    { name: "Zone C · Olive grove", moisture: 52, watering: false },
+    { name: "Zone D · Olive grove", moisture: 31, watering: false },
+    { name: "Zone E · Orchard", moisture: 47, watering: false },
+    { name: "Zone F · Vegetables", moisture: 40, watering: false }
+  ];
+  let cycles = 0;
+  let litresUsed = 0;
+
+  // Create one box per zone inside the grid
+  zones.forEach((zone, i) => {
+    const box = document.createElement("div");
+    box.className = "zone";
+    box.id = "zone-" + i;
+    twinGrid.appendChild(box);
+  });
+
+  // 15% moisture = brown (hue 20), 70% moisture = green (hue 130)
+  function moistureColour(value) {
+    const hue = 20 + (value - 15) * 2;
+    return `hsl(${hue}, 55%, 30%)`;
+  }
+
+  function updateTwin() {
+    cycles++;
+
+    zones.forEach((zone, i) => {
+      // 1. Read the sensor (simulated): the soil dries, or gets wetter while watering
+      if (zone.watering) {
+        zone.moisture += Math.random() * 4 + 2;
+      } else {
+        zone.moisture -= Math.random() * 2.5;
+      }
+      zone.moisture = Math.min(Math.max(zone.moisture, 15), 70);
+
+      // 2. Decide with the irrigation rule
+      if (zone.moisture < OPEN_BELOW) zone.watering = true;
+      if (zone.moisture > CLOSE_ABOVE) zone.watering = false;
+      if (zone.watering) litresUsed += LITRES_PER_CYCLE;
+
+      // 3. Act: repaint the zone
+      const box = document.getElementById("zone-" + i);
+      box.style.backgroundColor = moistureColour(zone.moisture);
+      box.classList.toggle("watering", zone.watering);
+      box.innerHTML = `
+        <p class="zone-name">${zone.name}</p>
+        <p class="zone-value">${zone.moisture.toFixed(1)}%</p>
+        <p class="zone-state">${zone.watering ? "💧 Valve open" : "Valve closed"}</p>`;
+    });
+
+    // Farm totals
+    const valvesOpen = zones.filter((zone) => zone.watering).length;
+    const timerLitres = cycles * zones.length * LITRES_PER_CYCLE * TIMER_SHARE;
+    const saving = Math.max(0, (1 - litresUsed / timerLitres) * 100);
+
+    document.getElementById("twin-readings").textContent = (cycles * zones.length).toLocaleString("en-GB");
+    document.getElementById("twin-valves").textContent = valvesOpen + " / " + zones.length;
+    document.getElementById("twin-litres").textContent = litresUsed.toLocaleString("en-GB") + " L";
+    document.getElementById("twin-saving").textContent = saving.toFixed(0) + "%";
+    document.getElementById("twin-time").textContent = new Date().toLocaleTimeString("en-GB");
+  }
+
+  updateTwin();                  // first reading
+  setInterval(updateTwin, 2000); // then one cycle every 2 seconds
 }
 
 // 5. Water savings calculator (Product page)

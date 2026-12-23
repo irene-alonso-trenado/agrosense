@@ -33,12 +33,12 @@ contact form.
 ## 3. Team and role assignment criteria
 | Member | Role | Why |
 |---|---|---|
-| Fernando | CEO & CFO | [Why] |
+| Fernando Gutiérrez Díaz | CEO & CFO | [Why] |
 | Irene Alonso Trenado | CTO | [Why] |
-| Jaime | CPO | [Why] |
-| Marcos | Lead Designer (UX/UI) | [Why] |
-| José | COO | [Why] |
-| Sarah | CMO | [Why] |
+| Jaime Barceló Guerrero | CPO | [Why] |
+| Marcos Hernández Sebastián | Lead Designer (UX/UI) | [Why] |
+| José Luis García Martínez | COO | [Why] |
+| Sarah González Henrique | CMO | [Why] |
 
 We also balanced the workload: every member built at least one section of the website, their own personal page and part of this document.
 ## 4. Sitemap
@@ -82,7 +82,13 @@ illustrations are original vector graphics created for the project, sharp at
 any size and under 2 KB each.
 - **Git and GitHub:** version control and teamwork; **GitHub Pages** to
 publish the website.
-- **What we learned:** [What we learned]
+- **What we learned:** Working on AgroSense taught us how a real static website 
+is organised: a global stylesheet built on design tokens, modular stylesheets
+for specific views, and a single JavaScript file whose blocks only run on the 
+page that needs them. We learned to use relative paths (../) correctly, to load
+JSON data with fetch() and why it needs a web server, and to make the site
+responsive with media queries. With Git we learned to work in parallel on
+separate files, to pull before every push and to resolve merge conflicts.
 ## 6. Architecture (technical notes)
 ```text
 agrosense/
@@ -138,7 +144,8 @@ Every member adds one line to their own list each time they push a change.
 ### Irene Alonso Trenado - CTO
 · (2026-12-21) Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
-· (2026-12-21) Changed some errors from the README
+· (2026-12-21) Changed some errors from the README.
+· (2026-12-23) Built the home page with the hero, key benefits and the Field Twin live dashboard.
 
 
 ### Jaime - CPO
