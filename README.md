@@ -29,7 +29,7 @@ the Product page explains features, how it works, use cases and pricing,
 includes a water savings calculator and links to one page per core feature;
 the rest of the pages present the company, the team, the partners and the
 contact form.
-27 / 103
+
 ## 3. Team and role assignment criteria
 | Member | Role | Why |
 |---|---|---|
@@ -69,7 +69,6 @@ built on design tokens (CSS variables) that are redefined for the dark theme;
 three modular stylesheets for specific views (dashboard.css, calculator.css
 and feature.css); Flexbox and Grid for the layout, keyframe animations and a
 media query for mobile devices.
-28 / 103
 - **JavaScript (client-side only):** js/main.js adds the dark mode (saved
 with localStorage), the mobile menu, the Field Twin (setInterval repeats a
 read-decide-act cycle every 2 seconds for 6 simulated sensors), the water
@@ -142,10 +141,13 @@ the explanations in this document describe how each part works.
 Every member adds one line to their own list each time they push a change.
 ### Fernando - CEO & CFO
 ### Irene Alonso Trenado - CTO
-· (2026-12-21) Created the project structure, the global stylesheet with dark
+· (2026-12-21) · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
-· (2026-12-21) Changed some errors from the README.
-· (2026-12-23) Built the home page with the hero, key benefits and the Field Twin live dashboard.
+· (2026-12-21) · Changed some errors from the README.
+· (2026-12-23) · Built the home page with the hero, key benefits and the Field Twin 
+live dashboard. Also wrote the "What we learned" part of the README.
+· (2026-12-23) · Added the team members' real names and fixed the README formatting and 
+the development log.
 
 
 ### Jaime - CPO
