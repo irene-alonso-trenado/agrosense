@@ -128,7 +128,22 @@ with a double click does not load them.
 
 Together they cover every layer of our product: sensors, irrigation, network and cloud.
 ## 8. Team work
-[Team work]
+
+We used our WhatsApp group to divide the website into pages and discuss shared details, such as which GitHub account to link in the footer. Irene set up the repository, global stylesheet and base scripts. The shared template keeps the navigation and footer consistent across the site.
+
+The product and feature pages illustrate how we split the work. Jaime's product cards link to José Luis's three pages, which explain the sensor, valve and cloud platform. Each page links back to the product overview. The three pages share one stylesheet, so a change to the layout or the specification tables applies to all of them.
+
+| Team member | Responsibilities |
+| --- | --- |
+| Fernando Gutiérrez Díaz | About, team organisation chart and partners |
+| Irene Alonso Trenado | Repository, global styles, theme switcher, home page, Field Twin and README template |
+| Jaime Barceló Guerrero | Product overview, water savings calculator, FAQ and legal notices |
+| Marcos Hernández Sebastián | Blog, filters and product brochure |
+| José Luis García Martínez | Contact form, client-side validation, feature pages, SVG illustrations and team work documentation |
+| Sarah González Henrique | Custom 404 page and conclusions |
+
+Each member is responsible for a personal profile and for recording their own changes in the development log.
+
 ## 9. Problems during the development
 [Problems]
 ## 10. Conclusions
@@ -155,4 +170,5 @@ the development log.
 · (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 ### Marcos - UX/UI Lead
 ### José - COO
+· (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
 ### Sarah - CMO

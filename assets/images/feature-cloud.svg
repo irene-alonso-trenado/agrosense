@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#eef6e6"/>
+  <!-- Cloud -->
+  <g fill="#1f5d3a">
+    <circle cx="92" cy="72" r="26"/>
+    <circle cx="125" cy="58" r="34"/>
+    <circle cx="160" cy="76" r="24"/>
+    <rect x="70" y="72" width="112" height="28" rx="14"/>
+  </g>
+  <!-- Live chart inside the cloud -->
+  <g fill="#7cc142">
+    <rect x="100" y="74" width="10" height="16"/>
+    <rect x="116" y="64" width="10" height="26"/>
+    <rect x="132" y="56" width="10" height="34"/>
+    <rect x="148" y="70" width="10" height="20"/>
+  </g>
+  <!-- Data travelling from the field to the cloud -->
+  <g stroke="#4fc3f7" stroke-width="2.5" stroke-dasharray="5 5">
+    <line x1="60" y1="142" x2="95" y2="100"/>
+    <line x1="120" y1="142" x2="125" y2="100"/>
+    <line x1="180" y1="142" x2="155" y2="100"/>
+  </g>
+  <!-- Sensors and valves in the field -->
+  <g fill="#2e7d4f">
+    <rect x="46" y="142" width="28" height="20" rx="4"/>
+    <rect x="106" y="142" width="28" height="20" rx="4"/>
+    <rect x="166" y="142" width="28" height="20" rx="4"/>
+  </g>
+  <g fill="#7cc142">
+    <circle cx="60" cy="152" r="3"/>
+    <circle cx="120" cy="152" r="3"/>
+    <circle cx="180" cy="152" r="3"/>
+  </g>
+</svg>

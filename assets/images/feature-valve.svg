@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" rx="16" fill="#eef6e6"/>
+  <!-- Solar panel that powers the valve -->
+  <rect x="170" y="28" width="48" height="30" rx="3" fill="#2e7d4f"/>
+  <path d="M186 28 V58 M202 28 V58 M170 43 H218" stroke="#eef6e6" stroke-width="2"/>
+  <line x1="194" y1="58" x2="194" y2="96" stroke="#90a4ae" stroke-width="4"/>
+  <!-- Irrigation pipe -->
+  <rect x="16" y="96" width="208" height="26" rx="6" fill="#90a4ae"/>
+  <!-- Valve body, stem and handle -->
+  <circle cx="120" cy="109" r="30" fill="#1f5d3a"/>
+  <rect x="112" y="58" width="16" height="24" fill="#1f5d3a"/>
+  <rect x="86" y="46" width="68" height="14" rx="7" fill="#7cc142"/>
+  <!-- Status light: valve open -->
+  <circle cx="120" cy="109" r="9" fill="#7cc142"/>
+  <!-- Water reaching the field -->
+  <path d="M200 134 C194 144 194 150 200 152 C206 150 206 144 200 134 Z" fill="#4fc3f7"/>
+  <path d="M216 146 C210 156 210 162 216 164 C222 162 222 156 216 146 Z" fill="#4fc3f7"/>
+  <path d="M184 150 C178 160 178 166 184 168 C190 166 190 160 184 150 Z" fill="#4fc3f7"/>
+</svg>

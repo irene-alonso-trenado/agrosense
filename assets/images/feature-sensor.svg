@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <defs>
+    <clipPath id="card">
+      <rect width="240" height="180" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <!-- Sky, grass and two soil layers -->
+    <rect width="240" height="180" fill="#eef6e6"/>
+    <rect x="0" y="100" width="240" height="10" fill="#7cc142"/>
+    <rect x="0" y="110" width="240" height="35" fill="#a1785a"/>
+    <rect x="0" y="145" width="240" height="35" fill="#8d6e4f"/>
+    <!-- Water in the soil -->
+    <circle cx="60" cy="130" r="4" fill="#4fc3f7"/>
+    <circle cx="185" cy="125" r="4" fill="#4fc3f7"/>
+    <circle cx="75" cy="162" r="4" fill="#4fc3f7"/>
+    <circle cx="170" cy="160" r="4" fill="#4fc3f7"/>
+    <!-- Sensor body, probe and status light -->
+    <rect x="104" y="44" width="32" height="56" rx="6" fill="#1f5d3a"/>
+    <rect x="114" y="100" width="12" height="58" fill="#b0bec5"/>
+    <polygon points="114,158 126,158 120,170" fill="#b0bec5"/>
+    <circle cx="120" cy="60" r="5" fill="#7cc142"/>
+    <!-- Measuring points at 15 cm and 40 cm -->
+    <line x1="128" y1="128" x2="150" y2="128" stroke="#ffffff" stroke-width="2"/>
+    <line x1="128" y1="158" x2="150" y2="158" stroke="#ffffff" stroke-width="2"/>
+    <!-- Antenna and wireless signal -->
+    <line x1="120" y1="44" x2="120" y2="26" stroke="#1f5d3a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M132 18 A14 14 0 0 1 132 40" fill="none" stroke="#4fc3f7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M142 10 A24 24 0 0 1 142 48" fill="none" stroke="#4fc3f7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
