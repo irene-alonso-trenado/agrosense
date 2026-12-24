@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Libelium",
+    "icon": "📡",
+    "area": "IoT sensors",
+    "description": "Spanish company from Zaragoza that designs IoT sensor platforms for smart agriculture, cities and the environment. A reference for our sensor design.",
+    "url": "https://www.libelium.com"
+  },
+  {
+    "name": "Netafim",
+    "icon": "💧",
+    "area": "Irrigation",
+    "description": "World leader in drip and precision irrigation. Our smart valves are designed to work with drip irrigation systems like theirs.",
+    "url": "https://www.netafim.com"
+  },
+  {
+    "name": "Arduino",
+    "icon": "🔌",
+    "area": "Prototyping",
+    "description": "Open-source hardware platform we used to build and test the first prototypes of our sensors and to learn how IoT devices work.",
+    "url": "https://www.arduino.cc"
+  },
+  {
+    "name": "Espressif Systems",
+    "icon": "🧠",
+    "area": "Microcontrollers",
+    "description": "Maker of the ESP32 microcontroller, the low-power chip that reads the soil sensors and sends the data in our devices.",
+    "url": "https://www.espressif.com"
+  },
+  {
+    "name": "The Things Industries",
+    "icon": "🌐",
+    "area": "LoRaWAN network",
+    "description": "Company behind The Things Stack, a LoRaWAN network server. It is the network technology that carries data from the field to the AgroSense Cloud.",
+    "url": "https://www.thethingsindustries.com"
+  },
+  {
+    "name": "Telefónica Tech",
+    "icon": "☁️",
+    "area": "Cloud and connectivity",
+    "description": "Spanish technology company offering IoT connectivity and cloud services. A key ally to scale AgroSense to cooperatives across Spain.",
+    "url": "https://telefonicatech.com"
+  }
+]

@@ -155,3 +155,25 @@ if (calcForm) {
   calcForm.addEventListener("input", calculate); // recalculate on every change
   calculate(); // first calculation
 }
+
+// 9. Partners: build the partner cards from data/partners.json (Partners page)
+const partnerList = document.getElementById("partner-list");
+if (partnerList) {
+  const partnerCount = document.getElementById("partner-count");
+  fetch("../data/partners.json")
+    .then((response) => response.json())
+    .then((partners) => {
+      partnerCount.textContent = `${partners.length} real companies that cover every layer of our product: sensors, irrigation, network and cloud.`;
+      partnerList.innerHTML = partners.map((partner) => `
+        <div class="card partner-card">
+          <span class="tag">${partner.area}</span>
+          <h3>${partner.icon} ${partner.name}</h3>
+          <p>${partner.description}</p>
+          <a href="${partner.url}" target="_blank" rel="noopener">Visit website ↗</a>
+        </div>`).join("");
+    })
+    .catch(() => {
+      partnerCount.textContent = "";
+      partnerList.innerHTML = '<p class="data-error">The partners could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
+    });
+}

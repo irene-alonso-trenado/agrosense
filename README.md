@@ -155,7 +155,8 @@ the explanations in this document describe how each part works.
 ## 12. Development log
 Every member adds one line to their own list each time they push a change.
 ### Fernando Gutiérrez Díaz - CEO & CFO
-· (2026-12-23) · Built the About page and the Team page with the organisational chart, and wrote the role assignment criteria.
+· 2026-12-23 · Built the About page and the Team page with the organisational chart, and wrote the role assignment criteria.
+· 2026-12-24 · Built the Partners page generated dynamically from data/partners.json and verified the partner selection table.
 ### Irene Alonso Trenado - CTO
 · (2026-12-21) · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
@@ -164,8 +165,6 @@ mode, the base JavaScript, the SVG logo and this README template.
 live dashboard. Also wrote the "What we learned" part of the README.
 · (2026-12-23) · Added the team members' real names and fixed the README formatting and 
 the development log.
-
-
 ### Jaime - CPO
 · (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 ### Marcos - UX/UI Lead
