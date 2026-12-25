@@ -157,6 +157,7 @@ Every member adds one line to their own list each time they push a change.
 ### Fernando Gutiérrez Díaz - CEO & CFO
 · 2026-12-23 · Built the About page and the Team page with the organisational chart, and wrote the role assignment criteria.
 · 2026-12-24 · Built the Partners page generated dynamically from data/partners.json and verified the partner selection table.
+· 2026-12-25 · Added my personal page with photos, bio, CV and social links.
 ### Irene Alonso Trenado - CTO
 · (2026-12-21) · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
