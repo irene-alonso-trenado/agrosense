@@ -168,6 +168,7 @@ live dashboard. Also wrote the "What we learned" part of the README.
 the development log.
 ### Jaime - CPO
 · (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
+- 2026-12-26 · Built the FAQ and legal page with the accordion.
 ### Marcos - UX/UI Lead
 ### José - COO
 · (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.

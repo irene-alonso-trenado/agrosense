@@ -177,3 +177,13 @@ if (partnerList) {
       partnerList.innerHTML = '<p class="data-error">The partners could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
     });
 }
+
+// 7. FAQ accordion (FAQ page)
+const faqQuestions = document.querySelectorAll(".faq-question");
+faqQuestions.forEach((question) => {
+  question.addEventListener("click", () => {
+    const item = question.parentElement;
+    item.classList.toggle("open");
+    question.setAttribute("aria-expanded", item.classList.contains("open"));
+  });
+});
