@@ -187,3 +187,38 @@ faqQuestions.forEach((question) => {
     question.setAttribute("aria-expanded", item.classList.contains("open"));
   });
 });
+// 8. Blog: load posts from data/blog-posts.json and filter them by tag (Blog page)
+const blogList = document.getElementById("blog-list");
+if (blogList) {
+  let posts = [];
+  function renderPosts(tag) {
+    const visible = tag === "All" ? posts : posts.filter((post) => post.tag === tag);
+    blogList.innerHTML = visible.map((post) => `
+      <article class="card">
+        <span class="tag">${post.tag}</span>
+        <h3>${post.title}</h3>
+        <p class="post-meta">${post.date} · by ${post.author}</p>
+        <p>${post.summary}</p>
+        <details>
+          <summary>Read more</summary>
+          <p>${post.body}</p>
+        </details>
+      </article>`).join("");
+  }
+  fetch("../data/blog-posts.json")
+    .then((response) => response.json())
+    .then((data) => {
+      posts = data;
+      renderPosts("All");
+    })
+    .catch(() => {
+      blogList.innerHTML = '<p class="data-error">The posts could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
+    });
+  document.querySelectorAll(".filter-btn").forEach((button) => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".filter-btn").forEach((other) => other.classList.remove("active"));
+      button.classList.add("active");
+      renderPosts(button.dataset.filter);
+    });
+  });
+}
