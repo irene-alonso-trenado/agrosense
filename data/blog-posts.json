@@ -1,0 +1,42 @@
+[
+  {
+    "title": "AgroSense is born: our first prototype is working",
+    "date": "January 2026",
+    "author": "Irene Alonso Trenado",
+    "tag": "Milestone",
+    "summary": "After months of testing, our first soil sensor sent its first reading to the cloud. It was the moment our university IoT project became a real product.",
+    "body": "The prototype uses an ESP32 microcontroller, a capacitive moisture probe and a LoRaWAN radio. It takes a reading every five minutes and goes back to sleep to save battery. Next step: testing it in a real field."
+  },
+  {
+    "title": "How a vineyard saved 28% of its water in one season",
+    "date": "March 2026",
+    "author": "Jaime Barceló Guerrero",
+    "tag": "Case study",
+    "summary": "A family vineyard in La Mancha tested AgroSense for one season. Irrigating only when the soil needed it reduced water use by 28% without hurting the harvest.",
+    "body": "Before AgroSense, the vineyard watered every two days by timer. With 8 sensors and 2 smart valves, irrigation adapted to each plot. The data also helped the owners plan the harvest date."
+  },
+  {
+    "title": "What is LoRaWAN and why it is perfect for farms",
+    "date": "April 2026",
+    "author": "Irene Alonso Trenado",
+    "tag": "Insights",
+    "summary": "Fields rarely have Wi-Fi or good mobile coverage. LoRaWAN is a wireless technology that sends small amounts of data over many kilometres using very little energy.",
+    "body": "One LoRaWAN gateway can cover up to 10 km in open fields and connect hundreds of sensors. Because sensors only send a few bytes, batteries can last for years. That is why it is one of the most used networks in agricultural IoT."
+  },
+  {
+    "title": "Launching the Field Twin: a live digital twin of a farm",
+    "date": "May 2026",
+    "author": "Marcos Hernández Sebastián",
+    "tag": "Milestone",
+    "summary": "Our home page now shows a live digital twin of a six-zone farm. Each zone reads its sensor, decides and opens or closes its own valve.",
+    "body": "A digital twin is a virtual copy of a physical system that is updated with its data. The Field Twin follows the same loop as our real devices: read the sensor, apply the irrigation rule and act. It is the easiest way to show a farmer how AgroSense thinks."
+  },
+  {
+    "title": "Drought in Spain: why precision irrigation matters",
+    "date": "June 2026",
+    "author": "Sarah González Henrique",
+    "tag": "Insights",
+    "summary": "Agriculture uses most of the fresh water in Spain, and droughts are becoming more frequent. Watering with data instead of habit is one of the easiest ways to adapt.",
+    "body": "Precision irrigation does not mean watering less, but watering better: the right amount, at the right time, in the right place. IoT sensors make this possible for any farm, not only for big companies."
+  }
+]
