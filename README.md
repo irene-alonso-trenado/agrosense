@@ -175,6 +175,7 @@ the development log.
 · (2026-12-28) · Revised and corrected some gramatical errors of the README.
 ### Marcos - UX/UI Lead
 · (2026-12-26) · Added my personal page, the blog page and its loading and tag filters
+· (2026-12-28) · Added button to download the product brochure and the brochure itself.
 ### José - COO
 · (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
 ### Sarah - CMO
