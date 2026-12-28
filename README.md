@@ -170,6 +170,7 @@ the development log.
 · (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 · (2026-12-26) · Built the FAQ and legal page with the accordion.
 · (2026-12-26) · Fixed the formatting of my previous development log entry.
+· (2026-12-28) · Built my personal page (Phase 10) with my bio, CPO responsibilities, education, skills, projects, GitHub and email links, and a downloadable CV.
 ### Marcos - UX/UI Lead
 ### José - COO
 · (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
