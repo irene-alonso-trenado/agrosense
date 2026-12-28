@@ -178,4 +178,5 @@ the development log.
 · (2026-12-28) · Added button to download the product brochure and the brochure itself.
 ### José - COO
 · (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
+· (2026-12-28) · Added my COO profile with two photos, a GitHub link and a summary of my studies and projects.
 ### Sarah - CMO
