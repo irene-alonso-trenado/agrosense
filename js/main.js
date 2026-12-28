@@ -222,3 +222,23 @@ if (blogList) {
     });
   });
 }
+
+// Contact form: use native HTML validation and keep demo data in the browser.
+const contactForm = document.getElementById("contact-form");
+if (contactForm) {
+  const confirmation = document.getElementById("form-success");
+
+  // Clear the previous confirmation when a new enquiry begins.
+  contactForm.addEventListener("input", () => {
+    confirmation.classList.remove("success");
+    confirmation.textContent = "";
+  });
+
+  // Prevent a real submission and confirm a valid demo enquiry.
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    confirmation.textContent = "Thank you! Your demo form is valid. No data was sent.";
+    confirmation.classList.add("success");
+    contactForm.reset();
+  });
+}

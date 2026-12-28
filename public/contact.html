@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AgroSense - Smart irrigation powered by IoT.">
+    <title>Contact | AgroSense</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="container nav-inner">
+        <a href="../index.html" class="logo"><img src="../assets/images/logo.svg" alt="">Agro<span>Sense</span></a>
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><button class="theme-toggle" aria-label="Switch between light and dark mode">🌙</button></li>
+          <li><a href="contact.html" class="btn btn-primary" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>Contact us</h1>
+          <p>Request a free demo, ask about pricing or propose a partnership.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container grid grid-2" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));">
+          <!-- Contact form (front-end only, no data is stored) -->
+          <form id="contact-form" class="card form" style="grid-template-columns: minmax(0, 1fr);" autocomplete="off">
+            <p>This demo checks your details in your browser. Nothing is sent or saved. Fields marked * are required.</p>
+            <div class="form-group" style="min-width: 0;">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" minlength="2" required aria-describedby="name-error" placeholder="Jane Smith">
+              <span class="error-text" id="name-error"></span>
+            </div>
+            <div class="form-group" style="min-width: 0;">
+              <label for="email">Email *</label>
+              <input type="email" id="email" required aria-describedby="email-error" placeholder="jane@farm.com">
+              <span class="error-text" id="email-error"></span>
+            </div>
+            <div class="form-group" style="min-width: 0;">
+              <label for="company">Farm or company (optional)</label>
+              <input type="text" id="company" placeholder="Green Valley Farm">
+            </div>
+            <div class="form-group" style="min-width: 0;">
+              <label for="topic">I am interested in *</label>
+              <select id="topic" required aria-describedby="topic-error">
+                <option value="">Choose an option</option>
+                <option value="demo">Requesting a demo</option>
+                <option value="pricing">Pricing and plans</option>
+                <option value="partnership">Partnership</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="error-text" id="topic-error"></span>
+            </div>
+            <div class="form-group" style="min-width: 0;">
+              <label for="message">Message * (at least 10 characters)</label>
+              <textarea id="message" minlength="10" required aria-describedby="message-error" placeholder="Tell us about your farm: crops, hectares, current irrigation..."></textarea>
+              <span class="error-text" id="message-error"></span>
+            </div>
+            <div class="form-group" style="min-width: 0;">
+              <label><input type="checkbox" id="privacy" required aria-describedby="privacy-error"> I accept the <a href="faq.html#privacy" target="_blank" rel="noopener">privacy policy</a> *</label>
+              <span class="error-text" id="privacy-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message (demo)</button>
+            <p class="form-message" id="form-success" role="status"></p>
+          </form>
+          <!-- Contact information -->
+          <div>
+            <div class="card">
+              <h3>Other ways to reach us</h3>
+              <p> 📍 Universidad Francisco de Vitoria, Pozuelo de Alarcón, Madrid</p>
+              <p> ✉️ hello@agrosense.example</p>
+              <p>🕒 Monday to Friday, 9:00 - 18:00</p>
+            </div>
+            <div class="card" style="margin-top: 1.5rem;">
+              <h3>Planning a demo?</h3>
+              <p>For a demo, tell us what you grow, how many hectares you irrigate and which irrigation system you use. We can then suggest a suitable plan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>AgroSense</h4>
+            <p>Smart irrigation powered by IoT. Grow more with less water.</p>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="team.html">Team</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="partners.html">Partners</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <ul>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="faq.html#terms">Terms of use</a></li>
+              <li><a href="faq.html#privacy">Privacy policy</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2026</span> AgroSense. All rights reserved. · <a href="https://github.com/irene-alonso-trenado/agrosense" target="_blank" rel="noopener noreferrer">GitHub repository</a></p>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/main.js">
+  </script>
+</body>
+</html>

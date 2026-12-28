@@ -180,4 +180,5 @@ the development log.
 · (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
 · (2026-12-28) · Added my COO profile with two photos, a GitHub link and a summary of my studies and projects.
 · (2026-12-28) · Added a downloadable PDF CV to my profile.
+· (2026-12-28) · Built the contact page with browser checks, a privacy link and a demo confirmation.
 ### Sarah - CMO
