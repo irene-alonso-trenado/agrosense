@@ -166,6 +166,7 @@ mode, the base JavaScript, the SVG logo and this README template.
 live dashboard. Also wrote the "What we learned" part of the README.
 · (2026-12-23) · Added the team members' real names and fixed the README formatting and 
 the development log.
+· 2026-12-28 · Built my personal page with my photos, bio and downloadable CV.
 ### Jaime - CPO
 · (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 · (2026-12-26) · Built the FAQ and legal page.
