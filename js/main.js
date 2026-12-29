@@ -223,22 +223,66 @@ if (blogList) {
   });
 }
 
-// Contact form: use native HTML validation and keep demo data in the browser.
+// Contact form: display accessible feedback without sending or storing data.
 const contactForm = document.getElementById("contact-form");
 if (contactForm) {
   const confirmation = document.getElementById("form-success");
+  const requiredFields = contactForm.querySelectorAll("[required]");
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-  // Clear the previous confirmation when a new enquiry begins.
-  contactForm.addEventListener("input", () => {
+  // Return a message for missing or malformed input, ignoring outer spaces.
+  function GetError(field) {
+    const value = field.value.trim();
+    let message = "";
+
+    if (field.id === "name" && value.length < 2) {
+      message = "Please enter your full name.";
+    } else if (field.id === "email" && (field.validity.typeMismatch || !emailPattern.test(value))) {
+      message = "Enter a valid email address, such as jane@farm.com.";
+    } else if (field.id === "topic" && !value) {
+      message = "Please choose an option.";
+    } else if (field.id === "message" && value.length < 10) {
+      message = "Please enter at least 10 characters.";
+    } else if (field.id === "privacy" && !field.checked) {
+      message = "Please accept the privacy policy.";
+    }
+    return message;
+  }
+
+  // Keep the visual state and screen reader feedback in sync.
+  function ValidateField(field) {
+    const message = GetError(field);
+    const invalid = message !== "";
+    document.getElementById(field.id + "-error").textContent = message;
+    field.classList.toggle("invalid", invalid);
+    field.setAttribute("aria-invalid", String(invalid));
+  }
+
+  // Remove stale confirmation text and recheck fields previously flagged.
+  contactForm.addEventListener("input", (event) => {
     confirmation.classList.remove("success");
     confirmation.textContent = "";
+    if (event.target.classList.contains("invalid")) {
+      ValidateField(event.target);
+    }
   });
 
-  // Prevent a real submission and confirm a valid demo enquiry.
+  // Show all errors together and move focus to the first field to correct.
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    confirmation.textContent = "Thank you! Your demo form is valid. No data was sent.";
-    confirmation.classList.add("success");
-    contactForm.reset();
+    requiredFields.forEach(ValidateField);
+    const firstInvalid = contactForm.querySelector(".invalid");
+    if (firstInvalid) {
+      confirmation.classList.remove("success");
+      confirmation.textContent = "";
+      firstInvalid.focus();
+    } else {
+      confirmation.textContent = "Thank you! Your demo form is valid. No data was sent.";
+      confirmation.classList.add("success");
+      contactForm.reset();
+    }
   });
+
+  // Leave native checks enabled until the custom handlers are installed.
+  contactForm.noValidate = true;
 }

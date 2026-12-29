@@ -181,4 +181,5 @@ the development log.
 · (2026-12-28) · Added my COO profile with two photos, a GitHub link and a summary of my studies and projects.
 · (2026-12-28) · Added a downloadable PDF CV to my profile.
 · (2026-12-28) · Built the contact page with browser checks, a privacy link and a demo confirmation.
+· (2026-12-28) · Added field-specific validation, inline feedback and focus on the first invalid field.
 ### Sarah - CMO
