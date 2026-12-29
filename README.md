@@ -205,6 +205,7 @@ mode, the base JavaScript, the SVG logo and this README template.
 - 2026-12-29 · Solved a merge conflict in the README after a teammate and I edited it at the same time, keeping both sets of changes, and explained it in the Conclusions.
 - 2026-12-29 · Together with Fernando, took over Sarah's tasks: added a placeholder page for her profile with a photo and updated the author of her blog post.
 - 2026-12-29 · Reorganised main.js: blocks in order from 1 to 9, consistent formatting and function names.
+- 2026-12-29 · Add some changes to the README
 ### Jaime - CPO
 - 2026-12-21 · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 - 2026-12-26 · Built the FAQ and legal page.
