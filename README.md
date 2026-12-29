@@ -174,6 +174,7 @@ the development log.
 · (2026-12-26) · Corrected the formatting of my previous entry in the README.
 · (2026-12-28) · Added my personal page with bio, CV and social links.
 · (2026-12-28) · Revised and corrected some gramatical errors of the README.
+· (2026-12-29) · Added my profile photo to the home, team and personal pages.
 ### Marcos - UX/UI Lead
 · (2026-12-26) · Added my personal page, the blog page and its loading and tag filters
 · (2026-12-28) · Added button to download the product brochure and the brochure itself.

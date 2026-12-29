@@ -130,6 +130,7 @@ p + p { margin-top: 0.8rem; }
 /* 12. Personal pages */
 .profile { display: grid; grid-template-columns: 300px 1fr; gap: 3rem; align-items: start; }
 .profile-photo { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+img[src$="/member-3.webp"] { object-position: center top; }
 .profile-photo-2 { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); margin-top: 1rem; }
 .social-links { display: flex; gap: 0.8rem; flex-wrap: wrap; margin: 1.5rem 0; }
 .social-links a { background: var(--green-dark); color: #ffffff; padding: 0.5rem 1rem; border-radius: 999px; text-decoration: none; }
