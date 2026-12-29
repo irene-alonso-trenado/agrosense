@@ -1,12 +1,56 @@
 /* ===== Feature pages (only loaded by feature-*.html) ===== */
-.feature-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
-.feature-illustration { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
-.spec-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: var(--surface); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
-.spec-table th, .spec-table td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--border); }
-.spec-table th { width: 40%; color: var(--heading); }
-.feature-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 3rem; }
-.feature-layout > * { min-width: 0; overflow-wrap: anywhere; }
+
+.feature-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.feature-illustration {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.spec-table th {
+  width: 40%;
+  color: var(--heading);
+}
+
+.feature-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.feature-layout > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 
 @media (max-width: 800px) {
-  .feature-layout { grid-template-columns: 1fr; }
+  .feature-layout {
+    grid-template-columns: 1fr;
+  }
 }

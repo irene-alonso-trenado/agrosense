@@ -3,11 +3,13 @@
 **Repository:** https://github.com/irene-alonso-trenado/agrosense
 Practical Work II - Fundamentals of Computer Engineering - Universidad
 Francisco de Vitoria.
+
 ## 1. Startup overview
 AgroSense is a fictional startup that sells a smart irrigation system for
 farms. Wireless soil sensors measure moisture and temperature, send the data
 by LoRaWAN to a cloud platform, and smart valves water each field only when
 the soil needs it.
+
 ## 2. Product design
 - **Product:** a sensor kit (soil sensors, smart valve and LoRaWAN gateway)
 plus a monthly subscription to the AgroSense Cloud platform.
@@ -41,6 +43,7 @@ contact form.
 | Sarah González Henrique | CMO | Interested in communication and social media; responsible for how AgroSense presents itself to farmers. |
 
 We also balanced the workload: every member built at least one section of the website, their own personal page and part of this document.
+
 ## 4. Sitemap
 ```mermaid
 graph TD
@@ -88,6 +91,7 @@ page that needs them. We learned to use relative paths (../) correctly, to load
 JSON data with fetch() and why it needs a web server, and to make the site
 responsive with media queries. With Git we learned to work in parallel on
 separate files, to pull before every push and to resolve merge conflicts.
+
 ## 6. Architecture (technical notes)
 ```text
 agrosense/
@@ -116,6 +120,7 @@ fast.
 - The JSON files are loaded with fetch(), so the site must be served by a web
 server (Live Server locally, GitHub Pages online); opening the HTML files
 with a double click does not load them.
+
 ## 7. Partner selection
 | Company | Website | Why we chose it |
 |---|---|---|
@@ -127,8 +132,8 @@ with a double click does not load them.
 | Telefonica Tech | https://telefonicatech.com | IoT connectivity and cloud services to scale in Spain. |
 
 Together they cover every layer of our product: sensors, irrigation, network and cloud.
-## 8. Team work
 
+## 8. Team work
 We used our WhatsApp group to divide the website into pages and discuss shared details, such as which GitHub account to link in the footer. Irene set up the repository, global stylesheet and base scripts. The shared template keeps the navigation and footer consistent across the site.
 
 The product and feature pages illustrate how we split the work. Jaime's product cards link to José Luis's three pages, which explain the sensor, valve and cloud platform. Each page links back to the product overview. The three pages share one stylesheet, so a change to the layout or the specification tables applies to all of them.
@@ -154,8 +159,10 @@ Each member is responsible for a personal profile and for recording their own ch
 | The blog and partners pages showed an error when we opened them by double-clicking the HTML file, because the browser blocks reading the JSON files that way. | We learned that these pages must be tested with Live Server or on GitHub Pages, where they load correctly, and we added an error message that explains this. |
 | When we checked the contact form, it said the message had been sent even when every field was empty, because none of the fields was marked as required. | We added the `required` attribute to the mandatory fields and tested the form again with empty fields, a wrong email and correct data. |
 | With the team members' real names, the boxes of the organisational chart were too wide and one of them moved to a new row. | We changed the CSS so the five boxes share the width equally and long names use two lines. |
+
 ## 10. Conclusions
 [Conclusions]
+
 ## 11. Use of AI tools
 We started by analysing our Practical Work I and researching different options for a product. At that stage we used an AI assistant (Claude) to help us compare our options with real startups that already exist in this field, and in the end we chose AgroSense. As a team we also decided how we wanted the website to look and what we wanted to sell. Since in Practical Work I we had studied sensors that take periodic readings, the idea of selling soil sensors and the software that controls them came naturally, together with different plans depending on the size of the farm.
 
@@ -166,6 +173,7 @@ To build it, we took as a model the assignments our professor uploads for class.
 We also used AI to help us with our CVs: it gave us a general template, which each of us adapted with our own information (studies, skills, languages and projects), and each of us checked the final version and added our own photo and contact details.
 
 The rest of this README, especially sections 5 and 6, explains how each part works and why we built it that way.
+
 ## 12. Development log
 Every member adds one line to their own list each time they push a change.
 ### Fernando Gutiérrez Díaz - CEO & CFO
@@ -174,6 +182,7 @@ Every member adds one line to their own list each time they push a change.
 - 2026-12-25 · Added my personal page with photos, bio, CV and social links.
 - 2026-12-29 · Created the custom 404 error page.
 - 2026-12-29 · Fixed the organisational chart so the five team members appear in the same row.
+- 2026-12-29 · PPolished css/dashboard.css, css/feature.css and css/styles.css and README.md presentation.
 ### Irene Alonso Trenado - CTO
 - 2026-12-21 · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
