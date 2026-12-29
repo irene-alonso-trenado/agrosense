@@ -183,6 +183,7 @@ Every member adds one line to their own list each time they push a change.
 - 2026-12-29 · Created the custom 404 error page.
 - 2026-12-29 · Fixed the organisational chart so the five team members appear in the same row.
 - 2026-12-29 · PPolished css/dashboard.css, css/feature.css and css/styles.css and README.md presentation.
+- 2026-12-29 · Added neutral portrait photo for Member 6 (member-6.webp).
 ### Irene Alonso Trenado - CTO
 - 2026-12-21 · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
