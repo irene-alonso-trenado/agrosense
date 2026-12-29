@@ -1,43 +1,58 @@
 // ===== AgroSense - main.js =====
 // All scripts run in the browser. No backend and no private keys.
+
+
 // 1. Dark mode (all pages). The choice is remembered with localStorage.
 const root = document.documentElement;
+
 const themeToggle = document.querySelector(".theme-toggle");
+
 function applyTheme(theme) {
- root.setAttribute("data-theme", theme);
- if (themeToggle) {
- themeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
- }
+  root.setAttribute("data-theme", theme);
+  if (themeToggle) {
+    themeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
+  }
 }
 
 applyTheme(localStorage.getItem("agrosense-theme") || "light");
+
 if (themeToggle) {
- themeToggle.addEventListener("click", () => {
- const newTheme = root.getAttribute("data-theme") === "dark" ? "light" :
-"dark";
- applyTheme(newTheme);
- localStorage.setItem("agrosense-theme", newTheme);
- });
+
+  themeToggle.addEventListener("click", () => {
+    const newTheme = root.getAttribute("data-theme") === "dark" ? "light" :
+    "dark";
+    applyTheme(newTheme);
+    localStorage.setItem("agrosense-theme", newTheme);
+  });
 }
 
 // 2. Mobile navigation menu
+
 const navToggle = document.querySelector(".nav-toggle");
+
 const navLinks = document.querySelector(".nav-links");
+
 if (navToggle && navLinks) {
- navToggle.addEventListener("click", () => {
- navLinks.classList.toggle("open");
+
+  navToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+
  });
 }
 
 // 3. Current year in the footer
+
 const yearSpan = document.getElementById("year");
+
 if (yearSpan) {
- yearSpan.textContent = new Date().getFullYear();
+  yearSpan.textContent = new Date().getFullYear();
 }
 
 // 4. Field Twin: live digital twin of a farm (Home page)
+
 // Six zones, each one with a simulated soil sensor. Every 2 seconds the loop
 // reads all the sensors, applies the irrigation rule and repaints the map.
+
 const twinGrid = document.getElementById("twin-grid");
 
 if (twinGrid) {
@@ -116,6 +131,7 @@ if (twinGrid) {
 
 // 5. Water savings calculator (Product page)
 const calcForm = document.getElementById("calc-form");
+
 if (calcForm) {
   const WATER_PRICE = 0.45; // euros per cubic metre (estimate)
   const KIT_PRICE = 249;    // one sensor kit covers up to 5 hectares
@@ -156,75 +172,10 @@ if (calcForm) {
   calculate(); // first calculation
 }
 
-// 9. Partners: build the partner cards from data/partners.json (Partners page)
-const partnerList = document.getElementById("partner-list");
-if (partnerList) {
-  const partnerCount = document.getElementById("partner-count");
-  fetch("../data/partners.json")
-    .then((response) => response.json())
-    .then((partners) => {
-      partnerCount.textContent = `${partners.length} real companies that cover every layer of our product: sensors, irrigation, network and cloud.`;
-      partnerList.innerHTML = partners.map((partner) => `
-        <div class="card partner-card">
-          <span class="tag">${partner.area}</span>
-          <h3>${partner.icon} ${partner.name}</h3>
-          <p>${partner.description}</p>
-          <a href="${partner.url}" target="_blank" rel="noopener">Visit website ↗</a>
-        </div>`).join("");
-    })
-    .catch(() => {
-      partnerCount.textContent = "";
-      partnerList.innerHTML = '<p class="data-error">The partners could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
-    });
-}
+// 6. Contact form: display accessible feedback without sending or storing data.
 
-// 7. FAQ accordion (FAQ page)
-const faqQuestions = document.querySelectorAll(".faq-question");
-faqQuestions.forEach((question) => {
-  question.addEventListener("click", () => {
-    const item = question.parentElement;
-    item.classList.toggle("open");
-    question.setAttribute("aria-expanded", item.classList.contains("open"));
-  });
-});
-// 8. Blog: load posts from data/blog-posts.json and filter them by tag (Blog page)
-const blogList = document.getElementById("blog-list");
-if (blogList) {
-  let posts = [];
-  function renderPosts(tag) {
-    const visible = tag === "All" ? posts : posts.filter((post) => post.tag === tag);
-    blogList.innerHTML = visible.map((post) => `
-      <article class="card">
-        <span class="tag">${post.tag}</span>
-        <h3>${post.title}</h3>
-        <p class="post-meta">${post.date} · by ${post.author}</p>
-        <p>${post.summary}</p>
-        <details>
-          <summary>Read more</summary>
-          <p>${post.body}</p>
-        </details>
-      </article>`).join("");
-  }
-  fetch("../data/blog-posts.json")
-    .then((response) => response.json())
-    .then((data) => {
-      posts = data;
-      renderPosts("All");
-    })
-    .catch(() => {
-      blogList.innerHTML = '<p class="data-error">The posts could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
-    });
-  document.querySelectorAll(".filter-btn").forEach((button) => {
-    button.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach((other) => other.classList.remove("active"));
-      button.classList.add("active");
-      renderPosts(button.dataset.filter);
-    });
-  });
-}
-
-// Contact form: display accessible feedback without sending or storing data.
 const contactForm = document.getElementById("contact-form");
+
 if (contactForm) {
   const confirmation = document.getElementById("form-success");
   const requiredFields = contactForm.querySelectorAll("[required]");
@@ -286,3 +237,81 @@ if (contactForm) {
   // Leave native checks enabled until the custom handlers are installed.
   contactForm.noValidate = true;
 }
+
+
+
+// 7. FAQ accordion (FAQ page)
+const faqQuestions = document.querySelectorAll(".faq-question");
+
+faqQuestions.forEach((question) => {
+  question.addEventListener("click", () => {
+    const item = question.parentElement;
+    item.classList.toggle("open");
+    question.setAttribute("aria-expanded", item.classList.contains("open"));
+  });
+});
+
+
+// 8. Blog: load posts from data/blog-posts.json and filter them by tag (Blog page)
+const blogList = document.getElementById("blog-list");
+
+if (blogList) {
+  let posts = [];
+
+  function renderPosts(tag) {
+    const visible = tag === "All" ? posts : posts.filter((post) => post.tag === tag);
+    blogList.innerHTML = visible.map((post) => `
+      <article class="card">
+        <span class="tag">${post.tag}</span>
+        <h3>${post.title}</h3>
+        <p class="post-meta">${post.date} · by ${post.author}</p>
+        <p>${post.summary}</p>
+        <details>
+          <summary>Read more</summary>
+          <p>${post.body}</p>
+        </details>
+      </article>`).join("");
+  }
+
+  fetch("../data/blog-posts.json")
+    .then((response) => response.json())
+    .then((data) => {
+      posts = data;
+      renderPosts("All");
+    })
+    .catch(() => {
+      blogList.innerHTML = '<p class="data-error">The posts could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
+    });
+
+  document.querySelectorAll(".filter-btn").forEach((button) => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".filter-btn").forEach((other) => other.classList.remove("active"));
+      button.classList.add("active");
+      renderPosts(button.dataset.filter);
+    });
+  });
+}
+
+// 9. Partners: build the partner cards from data/partners.json (Partners page)
+const partnerList = document.getElementById("partner-list");
+
+if (partnerList) {
+  const partnerCount = document.getElementById("partner-count");
+  fetch("../data/partners.json")
+    .then((response) => response.json())
+    .then((partners) => {
+      partnerCount.textContent = `${partners.length} real companies that cover every layer of our product: sensors, irrigation, network and cloud.`;
+      partnerList.innerHTML = partners.map((partner) => `
+        <div class="card partner-card">
+          <span class="tag">${partner.area}</span>
+          <h3>${partner.icon} ${partner.name}</h3>
+          <p>${partner.description}</p>
+          <a href="${partner.url}" target="_blank" rel="noopener">Visit website ↗</a>
+        </div>`).join("");
+    })
+    .catch(() => {
+      partnerCount.textContent = "";
+      partnerList.innerHTML = '<p class="data-error">The partners could not be loaded. Open the site with Live Server or GitHub Pages.</p>';
+    });
+}
+
