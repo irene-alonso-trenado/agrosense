@@ -164,7 +164,7 @@ Each member who took part is responsible for a personal profile and for recordin
 ## 10. Conclusions
 **The product idea.** AgroSense is a complete smart irrigation system. It works like a new full-time assistant for the farmer, a worker with three different jobs: the sensor that measures soil moisture, the platform that decides when to water and the valve that acts. We believe the website meets what was expected from the project and clearly explains how the product would work. If AgroSense were a real company, the next step would be to make it known, for example with its own social media accounts.
 
-**Team collaboration.** We divided the website by pages, so each person worked alone on their own page. When two people had to edit the same file, each of them wrote their part below the other's, without changing what was already there. Thanks to this, we had no conflicts with Git. The only problem was the JavaScript file, which we all shared and which became disorganised until we reorganised it. When one team member stopped answering, we started dealing with it a few days later and shared out her tasks, so it would not affect the rest of the project. Having a role in the startup brought us closer to how people work in a real company.
+**Team collaboration.** We divided the website by pages, so each person worked alone on their own page. When two people had to edit the same file, each of them wrote their part below the other's, without changing what was already there. Thanks to this, we almost never had conflicts with Git. The only one appeared at the end, when two of us edited the README at the same time; we solved it by keeping both sets of changes. The other problem was the JavaScript file, which we all shared and which became disorganised until we reorganised it. When one team member never answered, we started dealing with it a few days later and shared out her tasks, so it would not affect the rest of the project. Having a role in the startup brought us closer to how people work in a real company.
 
 **Technical choices.** We built the website only with HTML, CSS and JavaScript, and published it with GitHub Pages. The idea we like most is the dark mode, because many people already use their phone or computer with this option and we wanted the website to adapt to them.
 
@@ -201,6 +201,8 @@ mode, the base JavaScript, the SVG logo and this README template.
 - 2026-12-28 · Built my personal page with my photos, bio and downloadable CV.
 - 2026-12-29 · Rewrote the "Use of AI tools" section to make it clearer and more complete, added the problems we found during the development, including Sarah's situation, and fixed the format of the Development log entries so GitHub displays them as a list.
 - 2026-12-29 · Explained in the README that Sarah did not take part and who did her tasks, and wrote the Conclusions section.
+- 2026-12-29 · Solved a merge conflict in the README after a teammate and I edited it at the same time, keeping both sets of changes, and explained it in the Conclusions.
+- 2026-12-29 · Together with Fernando, took over Sarah's tasks: added a placeholder page for her profile with a photo and updated the author of her blog post.
 ### Jaime - CPO
 - 2026-12-21 · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 - 2026-12-26 · Built the FAQ and legal page.
