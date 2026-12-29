@@ -126,6 +126,8 @@ p + p { margin-top: 0.8rem; }
 .org-ceo { background: var(--green-dark); color: #ffffff; }
 .org-ceo strong { color: var(--lime); }
 .org-ceo:hover { background: var(--green); }
+/* Second level: the 5 boxes share the width so they fit in one row */
+.org-level .org-box:not(.org-ceo) { flex: 1 1 0; min-width: 150px; padding: 1rem; }
 
 /* 12. Personal pages */
 .profile { display: grid; grid-template-columns: 300px 1fr; gap: 3rem; align-items: start; }

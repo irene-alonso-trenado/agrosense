@@ -173,14 +173,13 @@ Every member adds one line to their own list each time they push a change.
 - 2026-12-24 · Built the Partners page generated dynamically from data/partners.json and verified the partner selection table.
 - 2026-12-25 · Added my personal page with photos, bio, CV and social links.
 - 2026-12-29 · Created the custom 404 error page.
+- 2026-12-29 · Fixed the organisational chart so the five team members appear in the same row.
 ### Irene Alonso Trenado - CTO
 - 2026-12-21 · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
 - 2026-12-21 · Changed some errors from the README.
-- 2026-12-23 · Built the home page with the hero, key benefits and the Field Twin 
-live dashboard. Also wrote the "What we learned" part of the README.
-- 2026-12-23 · Added the team members' real names and fixed the README formatting and 
-the development log.
+- 2026-12-23 · Built the home page with the hero, key benefits and the Field Twin live dashboard. Also wrote the "What we learned" part of the README.
+- 2026-12-23 · Added the team members' real names and fixed the README formatting and the development log.
 - 2026-12-28 · Built my personal page with my photos, bio and downloadable CV.
 - 2026-12-29 · Rewrote the "Use of AI tools" section to make it clearer and more complete, added the problems we found during the development, including Sarah's situation, and fixed the format of the Development log entries so GitHub displays them as a list.
 ### Jaime - CPO
