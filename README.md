@@ -145,43 +145,58 @@ The product and feature pages illustrate how we split the work. Jaime's product 
 Each member is responsible for a personal profile and for recording their own changes in the development log.
 
 ## 9. Problems during the development
-[Problems]
+| Problem | Solution |
+|---|---|
+| At the beginning we copied several pieces of text from a PDF document with the AI's base code and explanations and then adapted them ourselves in our local files. While doing this, page numbers and broken table rows slipped into the README. | We noticed them, removed the page numbers, rewrote the tables with one row per line in later commits, and from then on copied only from the online version of that document. |
+| Some links in our CVs did not work when we tested them. | We checked every link, changed the ones that were wrong and tested them again before uploading the final PDFs. |
+| We could have organised ourselves better: we did not start working on the project as soon as it was published, so some tasks were done closer to the deadline than we would have liked. | We learned that it is better to start from the first day the assignment is published, divide the work early and set our own intermediate deadlines. |
+| One team member, Sarah (CMO), did not take part in the project. We tried to contact her several times through our group chat and by message, but she never answered, so her tasks could not wait any longer. | Fernando (CEO & CFO) and Irene Alonso Trenado (CTO) took over her tasks so the project could be finished on time. We kept her role and name on the website and in this document, and we describe the work each of us really did in the Development log and in the Team work section. |
+| The blog and partners pages showed an error when we opened them by double-clicking the HTML file, because the browser blocks reading the JSON files that way. | We learned that these pages must be tested with Live Server or on GitHub Pages, where they load correctly, and we added an error message that explains this. |
+| When we checked the contact form, it said the message had been sent even when every field was empty, because none of the fields was marked as required. | We added the `required` attribute to the mandatory fields and tested the form again with empty fields, a wrong email and correct data. |
+| With the team members' real names, the boxes of the organisational chart were too wide and one of them moved to a new row. | We changed the CSS so the five boxes share the width equally and long names use two lines. |
 ## 10. Conclusions
 [Conclusions]
 ## 11. Use of AI tools
-We used AI tools to help us plan the structure and generate a first version
-of part of the code. Every member reviewed, adapted and tested the code, and
-the explanations in this document describe how each part works.
+We started by analysing our Practical Work I and researching different options for a product. At that stage we used an AI assistant (Claude) to help us compare our options with real startups that already exist in this field, and in the end we chose AgroSense. As a team we also decided how we wanted the website to look and what we wanted to sell. Since in Practical Work I we had studied sensors that take periodic readings, the idea of selling soil sensors and the software that controls them came naturally, together with different plans depending on the size of the farm.
+
+Once we had this idea, we used the AI to improve it, not to replace it. It helped us organise our ideas in a clearer way and suggested one addition that we liked: a digital twin, which became our Field Twin, a live simulation that shows how the system would work in a real field. With that structure we started to plan the website.
+
+To build it, we took as a model the assignments our professor uploads for class. For each file of the project, we first decided what it had to contain: its structure, its titles and the content we wanted. Then the AI gave us, file by file, a base version of the code and an explanation of how it worked, which each of us changed, reviewed and tested in their own part. The division of the pages and tasks between us followed the AI's proposal, which we adapted to our team. Along the way we added some extra ideas of our own: the most important one was the dark mode, which was our idea from the beginning, and we also chose the colour palette of the website. The illustrations of the website (the logo, the hero image and the three feature drawings) are SVG files: we described how we wanted each one to look, and the AI wrote their code based on that description. Some concepts, such as JavaScript events, fetch() or digital twins, were new to us, so we worked to understand every block before uploading it.
+
+We also used AI to help us with our CVs: it gave us a general template, which each of us adapted with our own information (studies, skills, languages and projects), and each of us checked the final version and added our own photo and contact details.
+
+The rest of this README, especially sections 5 and 6, explains how each part works and why we built it that way.
 ## 12. Development log
 Every member adds one line to their own list each time they push a change.
 ### Fernando Gutiérrez Díaz - CEO & CFO
-· (2026-12-23) · Built the About page and the Team page with the organisational chart, and wrote the role assignment criteria.
-· (2026-12-24) · Built the Partners page generated dynamically from data/partners.json and verified the partner selection table.
-· (2026-12-25) · Added my personal page with photos, bio, CV and social links.
-· (2026-12-29) · Created the custom 404 error page.
+- 2026-12-23 · Built the About page and the Team page with the organisational chart, and wrote the role assignment criteria.
+- 2026-12-24 · Built the Partners page generated dynamically from data/partners.json and verified the partner selection table.
+- 2026-12-25 · Added my personal page with photos, bio, CV and social links.
+- 2026-12-29 · Created the custom 404 error page.
 ### Irene Alonso Trenado - CTO
-· (2026-12-21) · Created the project structure, the global stylesheet with dark
+- 2026-12-21 · Created the project structure, the global stylesheet with dark
 mode, the base JavaScript, the SVG logo and this README template.
-· (2026-12-21) · Changed some errors from the README.
-· (2026-12-23) · Built the home page with the hero, key benefits and the Field Twin 
+- 2026-12-21 · Changed some errors from the README.
+- 2026-12-23 · Built the home page with the hero, key benefits and the Field Twin 
 live dashboard. Also wrote the "What we learned" part of the README.
-· (2026-12-23) · Added the team members' real names and fixed the README formatting and 
+- 2026-12-23 · Added the team members' real names and fixed the README formatting and 
 the development log.
-· 2026-12-28 · Built my personal page with my photos, bio and downloadable CV.
+- 2026-12-28 · Built my personal page with my photos, bio and downloadable CV.
+- 2026-12-29 · Rewrote the "Use of AI tools" section to make it clearer and more complete, added the problems we found during the development, including Sarah's situation, and fixed the format of the Development log entries so GitHub displays them as a list.
 ### Jaime - CPO
-· (2026-12-21) · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
-· (2026-12-26) · Built the FAQ and legal page.
-· (2026-12-26) · Corrected the formatting of my previous entry in the README.
-· (2026-12-28) · Added my personal page with bio, CV and social links.
-· (2026-12-28) · Revised and corrected some gramatical errors of the README.
-· (2026-12-29) · Added my profile photo to the home, team and personal pages.
+- 2026-12-21 · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
+- 2026-12-26 · Built the FAQ and legal page.
+- 2026-12-26 · Corrected the formatting of my previous entry in the README.
+- 2026-12-28 · Added my personal page with bio, CV and social links.
+- 2026-12-28 · Revised and corrected some gramatical errors of the README.
+- 2026-12-29 · Added my profile photo to the home, team and personal pages.
 ### Marcos - UX/UI Lead
-· (2026-12-26) · Added my personal page, the blog page and its loading and tag filters
-· (2026-12-28) · Added button to download the product brochure and the brochure itself.
+- 2026-12-26 · Added my personal page, the blog page and its loading and tag filters
+- 2026-12-28 · Added button to download the product brochure and the brochure itself.
 ### José - COO
-· (2026-12-23) · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
-· (2026-12-28) · Added my COO profile with two photos, a GitHub link and a summary of my studies and projects.
-· (2026-12-28) · Added a downloadable PDF CV to my profile.
-· (2026-12-28) · Built the contact page with browser checks, a privacy link and a demo confirmation.
-· (2026-12-28) · Added field-specific validation, inline feedback and focus on the first invalid field.
+- 2026-12-23 · Added the sensor, valve and cloud pages, their SVG illustrations and shared styles. Documented team responsibilities in section 8.
+- 2026-12-28 · Added my COO profile with two photos, a GitHub link and a summary of my studies and projects.
+- 2026-12-28 · Added a downloadable PDF CV to my profile.
+- 2026-12-28 · Built the contact page with browser checks, a privacy link and a demo confirmation.
+- 2026-12-28 · Added field-specific validation, inline feedback and focus on the first invalid field.
 ### Sarah - CMO
