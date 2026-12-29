@@ -1,0 +1,47 @@
+f7a3c2a | Irene | 2026-12-29 | Update README
+b6af673 | Irene | 2026-12-29 | Add some changes to the README
+3a02d7c | Irene | 2026-12-29 | Reorganise main.js blocks and formatting
+7adf062 | Irene | 2026-12-29 | Add Sarah´s placeholder page, update blog post author and document merge conflict
+182b009 | Irene | 2026-12-29 | Merge branch 'main' of https://github.com/irene-alonso-trenado/agrosense
+0d58f46 | Irene | 2026-12-29 | Merge teammate´s changes into README
+6fbd435 | fernando-gutierrez-diaz | 2026-12-29 | Add portait photo for member 6
+4fc0d0b | Irene | 2026-12-29 | Add notes about Sarah´s tasks and write conclusions
+9e70005 | fernando-gutierrez-diaz | 2026-12-29 | Format and polish CSS stylesheets and README presentation
+5d5969e | fernando-gutierrez-diaz | 2026-12-29 | Fix organisational chart layout so all members fit in one row
+1e3b0dd | Irene | 2026-12-29 | Rewrite AI use section, add developmente problems and fix development log format
+9f0dd60 | Jaime Barceló | 2026-12-29 | Update profile picture and add second photo of Jaime Barceló Guerrero
+6528244 | Jaime Barceló | 2026-12-29 | Add Jaime Barceló Guerrero's profile photo
+13287ed | fernando-gutierrez-diaz | 2026-12-29 | Update development log with 404 page entry
+8ace6d9 | fernando-gutierrez-diaz | 2026-12-29 | Add custom 404 error page
+a8a3149 | José Luis García Martínez | 2026-12-29 | Add client-side contact form validation and inline error messages
+486579f | José Luis García Martínez | 2026-12-28 | Add contact page with enquiry form and demo confirmation
+1827b53 | José Luis García Martínez | 2026-12-28 | Add downloadable PDF CV to Jose Luis Garcia Martinez's personal page
+2bd445d | José Luis García Martínez | 2026-12-28 | Add personal page, bio and photos of José Luis García Martínez
+5328399 | marcos-hernandez-sebastian | 2026-12-28 | Add download button for product brochure
+e7eedec | marcos-hernandez-sebastian | 2026-12-28 | Add brochure download button
+0c2af3f | marcos-hernandez-sebastian | 2026-12-28 | Add downloadble product brochure
+cbfccb4 | marcos-hernandez-sebastian | 2026-12-28 | Update README with new personal and blog page details
+420a1ca | Irene | 2026-12-28 | Add my personal page with photos and CV
+b498cc5 | Jaime Barceló | 2026-12-28 | Update Jaime's development log in the README
+ee73a78 | Jaime Barceló | 2026-12-28 | Add personal page, bio and CV of Jaime Barceló Guerrero
+c61f8b4 | marcos-hernandez-sebastian | 2026-12-26 | Add blog loading and tag filters
+397d9f9 | marcos-hernandez-sebastian | 2026-12-26 | Add member4 page
+6394bb1 | marcos-hernandez-sebastian | 2026-12-26 | Add Member 4 pictures
+daa21ce | marcos-hernandez-sebastian | 2026-12-26 | Add Member 4 CV
+655d0c9 | marcos-hernandez-sebastian | 2026-12-26 | Add blog page
+deb1280 | marcos-hernandez-sebastian | 2026-12-26 | Add blog posts in JSON
+55bc6d5 | Jaime Barceló | 2026-12-26 | Fix FAQ entry formatting in README development log
+7ad830a | Jaime Barceló | 2026-12-26 | Add FAQ and legal page with accordion
+e888b92 | fernando-gutierrez-diaz | 2026-12-25 | Add personal page, photos and CV of Member 1 (Fernando Gutiérrez Díaz)
+3ae9eba | fernando-gutierrez-diaz | 2026-12-24 | Add partners page generated from partners.json
+42e2072 | José Luis García Martínez | 2026-12-23 | Add individual feature pages with SVG illustrations
+5353824 | fernando-gutierrez-diaz | 2026-12-23 | Fix team page formatting and member names
+84310cf | fernando-gutierrez-diaz | 2026-12-23 | Add about page and team page with organisational chart
+ad50208 | Irene | 2026-12-23 | Add team names and fix README formatting
+9bbff12 | Irene | 2026-12-23 | Add home page with Field Twin live dashboard
+178193a | Jaime Barceló | 2026-12-21 | Add product page with pricing and water savings calculator
+fde2813 | Irene | 2026-12-21 | Fix README formatting: partners table, roles table and development log
+d5763fa | Irene | 2026-12-21 | Add project structure, global stylesheet, base JavaScript and README template
+30c3e75 | irene-alonso-trenado | 2026-12-21 | Correct spelling of 'Agrosense' to 'AgroSense'
+760c6e4 | irene-alonso-trenado | 2026-12-21 | Correct capitalization of project name in README
+060ec0d | irene-alonso-trenado | 2026-12-21 | Initial commit
