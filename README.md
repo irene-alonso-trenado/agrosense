@@ -38,8 +38,8 @@ contact form.
 | Jaime Barceló Guerrero | CPO | Interested in understanding users' needs; turned our IoT research into a product with clear features and prices. |
 | Marcos Hernández Sebastián | Lead Designer (UX/UI) | Creative profile with an eye for design; responsible for the visual identity, the blog and the product brochure. |
 | José Luis García Martínez | COO | Organised and methodical; coordinated tasks and deadlines and built the contact and feature pages. |
-| Sarah González Henrique | CMO | Interested in communication and social media; responsible for how AgroSense presents itself to farmers. |
-
+| Sarah González Henrique | CMO\*| Interested in communication and social media; responsible for how AgroSense presents itself to farmers. |
+\ The CMO role was initially assigned to Sarah, but she did not take part in the project. Fernando and Irene Alonso Trenado took over her tasks.*
 We also balanced the workload: every member built at least one section of the website, their own personal page and part of this document.
 ## 4. Sitemap
 ```mermaid
@@ -135,14 +135,15 @@ The product and feature pages illustrate how we split the work. Jaime's product 
 
 | Team member | Responsibilities |
 | --- | --- |
-| Fernando Gutiérrez Díaz | About, team organisation chart and partners |
-| Irene Alonso Trenado | Repository, global styles, theme switcher, home page, Field Twin and README template |
+| Fernando Gutiérrez Díaz | About, team organisation chart, partners and custom 404 page\* |
+| Irene Alonso Trenado | Repository, global styles, theme switcher, home page, Field Twin, README template, placeholder page for Sarah\*, one blog post\* and         conclusions\* |
 | Jaime Barceló Guerrero | Product overview, water savings calculator, FAQ and legal notices |
 | Marcos Hernández Sebastián | Blog, filters and product brochure |
 | José Luis García Martínez | Contact form, client-side validation, feature pages, SVG illustrations and team work documentation |
 | Sarah González Henrique | Custom 404 page and conclusions |
 
-Each member is responsible for a personal profile and for recording their own changes in the development log.
+Each member who took part is responsible for a personal profile and for recording their own changes in the development log.
+*\* These tasks were initially assigned to Sarah (CMO). Since she did not take part in the project, Fernando and Irene took them over.*
 
 ## 9. Problems during the development
 | Problem | Solution |
@@ -155,7 +156,15 @@ Each member is responsible for a personal profile and for recording their own ch
 | When we checked the contact form, it said the message had been sent even when every field was empty, because none of the fields was marked as required. | We added the `required` attribute to the mandatory fields and tested the form again with empty fields, a wrong email and correct data. |
 | With the team members' real names, the boxes of the organisational chart were too wide and one of them moved to a new row. | We changed the CSS so the five boxes share the width equally and long names use two lines. |
 ## 10. Conclusions
-[Conclusions]
+**The product idea.** AgroSense is a complete smart irrigation system. It works like a new full-time assistant for the farmer, a worker with three different jobs: the sensor that measures soil moisture, the platform that decides when to water and the valve that acts. We believe the website meets what was expected from the project and clearly explains how the product would work. If AgroSense were a real company, the next step would be to make it known, for example with its own social media accounts.
+
+**Team collaboration.** We divided the website by pages, so each person worked alone on their own page. When two people had to edit the same file, each of them wrote their part below the other's, without changing what was already there. Thanks to this, we had no conflicts with Git. The only problem was the JavaScript file, which we all shared and which became disorganised until we reorganised it. When one team member stopped answering, we started dealing with it a few days later and shared out her tasks, so it would not affect the rest of the project. Having a role in the startup brought us closer to how people work in a real company.
+
+**Technical choices.** We built the website only with HTML, CSS and JavaScript, and published it with GitHub Pages. The idea we like most is the dark mode, because many people already use their phone or computer with this option and we wanted the website to adapt to them.
+
+**The overall development experience.** What we are most proud of is having learned to build a website from scratch. We take away new knowledge and a stronger foundation in GitHub, HTML and CSS for future projects. If we had to start again, we would start earlier, from the very first day. With this project we have seen that code can be used to create things that are visually very beautiful.
+
+*\* This section was initially assigned to Sarah (CMO). Since she did not take part in the project, Irene wrote it.*
 ## 11. Use of AI tools
 We started by analysing our Practical Work I and researching different options for a product. At that stage we used an AI assistant (Claude) to help us compare our options with real startups that already exist in this field, and in the end we chose AgroSense. As a team we also decided how we wanted the website to look and what we wanted to sell. Since in Practical Work I we had studied sensors that take periodic readings, the idea of selling soil sensors and the software that controls them came naturally, together with different plans depending on the size of the farm.
 
@@ -182,6 +191,7 @@ mode, the base JavaScript, the SVG logo and this README template.
 - 2026-12-23 · Added the team members' real names and fixed the README formatting and the development log.
 - 2026-12-28 · Built my personal page with my photos, bio and downloadable CV.
 - 2026-12-29 · Rewrote the "Use of AI tools" section to make it clearer and more complete, added the problems we found during the development, including Sarah's situation, and fixed the format of the Development log entries so GitHub displays them as a list.
+- 2026-12-29 · Explained in the README that Sarah did not take part and who did her tasks, and wrote the Conclusions section.
 ### Jaime - CPO
 - 2026-12-21 · Built the product page with features, how it works, use cases, pricing and the water savings calculator.
 - 2026-12-26 · Built the FAQ and legal page.
@@ -199,3 +209,4 @@ mode, the base JavaScript, the SVG logo and this README template.
 - 2026-12-28 · Built the contact page with browser checks, a privacy link and a demo confirmation.
 - 2026-12-28 · Added field-specific validation, inline feedback and focus on the first invalid field.
 ### Sarah - CMO
+\ No entries: Sarah did not take part in the project. Her tasks (the 404 page, the conclusions and one blog post) were done by Fernando and Irene and appear in their logs.*
